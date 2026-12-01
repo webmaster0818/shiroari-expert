@@ -44,7 +44,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-11-23">
+    <ArticleLayout meta={meta} updatedAt="2026-12-01">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ駆除の見積書には、多くの場合「5年保証」と記載されています。

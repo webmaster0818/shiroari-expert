@@ -50,6 +50,7 @@ const faqs: FaqItem[] = [
 export default function Page() {
   // 2026-11-04: 「シェアNo.1」を本ページから外す（11/3 宣言）。providers.ts は TOP でも使うので変えない。
   // 2026-11-07: ハウスプロテクトの「4.7点」を TOP と同じ公式出典・件数に（11/6 宣言）。公式TOP を 2026-11-07 に確認（5702件・4.7・2024年6月時点で不変）。
+  // 2026-12-01: 公式の件数表示が 5,702→5,775件に変わっていた（公式TOP 2026-12-01確認）。件数は変動するため外し、平均点と出典のみに。
   const top = getTopProviders().map((p) => {
     if (p.slug === "asante") return { ...p, tagline: "東証プライム上場の大手（公式記載）" };
     if (p.slug === "house-protect") {
@@ -57,7 +58,7 @@ export default function Page() {
         ...p,
         features: p.features.map((f) =>
           f.startsWith("全社クチコミ")
-            ? "公式サイトに「ハウスプロテクト全社のクチコミ（5702件）の平均点 4.7」と掲載されています（2024年6月時点・同社調べ／当サイトによる評価ではありません）。出典：https://house-protect.net/（2026年11月7日確認）"
+            ? "公式サイトに、ハウスプロテクト全社のクチコミの平均点は4.7と掲載されています（2024年6月時点・同社調べ／当サイトによる評価ではありません。クチコミ件数は公式サイトの表示が変わるため記載していません）。出典：https://house-protect.net/（2026年12月1日確認）"
             : f,
         ),
       };
@@ -65,7 +66,7 @@ export default function Page() {
     return p;
   });
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-11-23">
+    <ArticleLayout meta={meta} updatedAt="2026-12-01">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ駆除業者を選ぶうえで最も重要なのは、<strong>公益社団法人日本しろあり対策協会の加盟有無</strong>と、<strong>施工方式・保証・対応エリア</strong>の3点が明確に開示されているかです。本記事では、公式サイトで運営会社と施工内容を確認できる主要6社を、編集部が独自基準で比較しました。
