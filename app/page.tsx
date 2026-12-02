@@ -61,28 +61,17 @@ const persona = [
   },
 ];
 
-// 2026-12-01: providers.ts のハウスプロテクト（保証・対応エリア・確認日・クチコミ件数）を公式どおりに直したが、
-// TOP は 11/24 に変更済みで 7日ルール中のため、TOP の表示だけ 12/1 以前の値に据え置く。12/2 以降にこの据え置きを外す。
-const TOP_HOLD_HOUSE_PROTECT = {
-  areas: "関東・関西・東海・中四国・九州（一部都道府県）／公式で要確認",
-  warranty: "業界最長クラスの保証期間（築年数・施工内容で変動）",
-  sourceConfirmed: "2026年10月16日",
-};
-const TOP_PROVIDERS_LIST = PROVIDERS.map((p) =>
-  p.slug === "house-protect" ? { ...p, ...TOP_HOLD_HOUSE_PROTECT } : p,
-);
-
 export default function Home() {
   // trust-audit C6（2026-11-03）: ハウスプロテクトの「4.7点」に出典を付ける。値は同社公式TOP（2026-11-03確認）どおり（件数 5,492→5,702）。
   // gyousha-erabikata は okina 判断待ちのため providers.ts は変えず TOP のみ差し替え。
+  // 2026-12-02: 7日ルール（TOP 11/24 変更）明けのため 12/1 の TOP 据え置きを外し、providers.ts の公式値（最長10年保証・32都府県・12/1確認）にそろえた。件数は gyousha と同じく外す。
   const top = getTopProviders().map((p) =>
     p.slug === "house-protect"
       ? {
           ...p,
-          ...TOP_HOLD_HOUSE_PROTECT,
           features: p.features.map((f) =>
             f.startsWith("全社クチコミ")
-              ? "公式サイトに「ハウスプロテクト全社のクチコミ（5702件）の平均点 4.7」と掲載されています（2024年6月時点・同社調べ／当サイトによる評価ではありません）。出典：https://house-protect.net/（2026年11月3日確認）"
+              ? "公式サイトに、ハウスプロテクト全社のクチコミの平均点は4.7と掲載されています（2024年6月時点・同社調べ／当サイトによる評価ではありません。クチコミ件数は公式サイトの表示が変わるため記載していません）。出典：https://house-protect.net/（2026年12月1日確認）"
               : f,
           ),
         }
@@ -181,7 +170,7 @@ export default function Home() {
           <p className="text-muted text-sm text-center mb-8">
             各社の対応エリア・保証・電話受付を一覧で比較できます
           </p>
-          <ComparisonTable providers={TOP_PROVIDERS_LIST} />
+          <ComparisonTable providers={PROVIDERS} />
         </div>
       </section>
 
