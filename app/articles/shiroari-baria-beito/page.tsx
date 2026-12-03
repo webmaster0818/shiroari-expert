@@ -40,13 +40,13 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} publishedAt="2026-10-17" updatedAt="2026-10-17">
+    <ArticleLayout meta={meta} publishedAt="2026-10-17" updatedAt="2026-12-03">
       <FaqJsonLd items={faqs} />
       <p>
         バリア工法とベイト工法の違いは、<strong>薬剤で建物を守る範囲をつくるか、餌でコロニーそのものを駆除するか</strong>にあります。
         公益社団法人日本しろあり対策協会は、どちらの工法でも協会の仕様書を守って施工すれば効果はあるとしたうえで、
         一般的にはベイト工法のほうが費用がかかると回答しています。
-        本記事では、協会の「防除施工標準仕様書（令和7年10月版）」と公式Q&amp;Aにもとづき、仕組み・維持管理・保証の考え方を比較します。
+        本記事では、協会の「防除施工標準仕様書（令和8年10月版）」と公式Q&amp;Aにもとづき、仕組み・維持管理・保証の考え方を比較します。
       </p>
       <p className="text-sm">
         ※「バリア工法」は業界で広く使われる呼び方で、協会の仕様書では「土壌処理」と「木材処理」として規定されています。
@@ -89,10 +89,10 @@ export default function Page() {
       </div>
       <p className="text-sm">
         出典：公益社団法人日本しろあり対策協会
-        <a href={SHIYOUSHO} target="_blank" rel="noopener noreferrer">「防除施工標準仕様書（令和7年10月版）」</a>、
+        <a href={SHIYOUSHO} target="_blank" rel="noopener noreferrer">「防除施工標準仕様書（令和8年10月版）」</a>、
         <a href={BOUJO} target="_blank" rel="noopener noreferrer">「シロアリ防除について」</a>、
         <a href={faq(2682)} target="_blank" rel="noopener noreferrer">Q&amp;A「ベイト工法と薬剤の散布施工はどう違うのですか」</a>
-        （いずれも2026年11月12日確認）
+        （いずれも2026年12月3日確認）
       </p>
 
       <h2>バリア工法（土壌処理・木材処理）の仕組み</h2>
