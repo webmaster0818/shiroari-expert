@@ -46,7 +46,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} publishedAt="2026-10-17" updatedAt="2026-10-17">
+    <ArticleLayout meta={meta} publishedAt="2026-10-17" updatedAt="2026-12-05">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ対策を築年数で考える際の基準は、<strong>防除処理から5年</strong>です。
@@ -192,10 +192,10 @@ export default function Page() {
       </p>
       <p className="text-sm">
         出典：公益社団法人日本しろあり対策協会
-        <a href={SHIYOUSHO} target="_blank" rel="noopener noreferrer">「防除施工標準仕様書（令和7年10月版）」</a>
+        <a href={SHIYOUSHO} target="_blank" rel="noopener noreferrer">「防除施工標準仕様書（令和8年10月版）」</a>
         、同「よくある質問」、e-Gov法令検索
         <a href={EGOV_REI} target="_blank" rel="noopener noreferrer">「建築基準法施行令」第49条</a>
-        （いずれも2026年11月12日確認）
+        （いずれも2026年12月5日確認）
       </p>
 
       <FAQ items={faqs} />
