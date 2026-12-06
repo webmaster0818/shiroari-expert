@@ -230,7 +230,7 @@ export default function Page() {
         見つけた<strong>時間帯（昼か夜か）</strong>も種類を判断する手がかりとなるため、記録しておくことをおすすめします。
       </p>
       <p>
-        羽アリが巣立った後の女王・王、卵、幼虫については、<Link href="/articles/shiroari-joou/">シロアリの女王</Link>・<Link href="/articles/shiroari-tamago/">シロアリの卵</Link>・<Link href="/articles/shiroari-youchuu/">シロアリの幼虫</Link>でご説明しています。
+        種類ごとの巣の違いは<Link href="/articles/shiroari-su/">シロアリの巣</Link>で、羽アリが巣立った後の女王・王、卵、幼虫については、<Link href="/articles/shiroari-joou/">シロアリの女王</Link>・<Link href="/articles/shiroari-tamago/">シロアリの卵</Link>・<Link href="/articles/shiroari-youchuu/">シロアリの幼虫</Link>でご説明しています。
       </p>
 
       <FAQ items={faqs} />

@@ -143,6 +143,7 @@ export default function Page() {
       <h2>選ぶ際に確認しておきたいこと</h2>
       <p>
         協会のQ&amp;Aでは、工法ごとの向き不向きを一律には示していません。当サイトでは、協会の回答と仕様書から読み取れる判断材料として、次の点の確認をおすすめします。
+        使われる薬剤の種類と安全性は<Link href="/articles/shiroari-yakuzai/">シロアリ駆除の薬剤</Link>、ホウ酸系の薬剤は<Link href="/articles/shiroari-housan/">シロアリ対策のホウ酸</Link>でご説明しています。
       </p>
       <ul>
         <li>

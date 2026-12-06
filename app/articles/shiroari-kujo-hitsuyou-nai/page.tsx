@@ -142,6 +142,9 @@ export default function Page() {
         協会はこの規定について、シロアリが生息している地域では実質的に義務付けであると説明しています（
         <a href={faq(2716)} target="_blank" rel="noopener noreferrer">協会Q&amp;A</a>）。
       </p>
+      <p>
+        賃貸住宅でシロアリが出た場合の連絡先や費用負担の考え方は<Link href="/articles/shiroari-chintai/">賃貸住宅でシロアリが出たら</Link>でご説明しています。
+      </p>
 
       <h2>「必要」と言われたときこそ、比べてから決める</h2>
       <p>
