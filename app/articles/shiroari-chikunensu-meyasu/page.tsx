@@ -66,6 +66,7 @@ export default function Page() {
         なお、5年を過ぎた時点ですぐに被害が出るわけではないとも回答しています（
         <a href={faq(2654)} target="_blank" rel="noopener noreferrer">協会Q&amp;A</a>）。
         5年はあくまで再処理の目安であり、被害の有無は点検で確認する必要があります。
+        点検で異常がない場合に予防施工をするかどうかの考え方は<Link href="/articles/shiroari-kujo-hitsuyou-nai/">シロアリ駆除は必要ない？</Link>でご説明しています。
       </p>
 
       <h2>段階別の確認事項</h2>

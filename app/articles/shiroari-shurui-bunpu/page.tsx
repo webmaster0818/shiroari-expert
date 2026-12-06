@@ -220,6 +220,7 @@ export default function Page() {
         一方、アメリカカンザイシロアリは乾いた木材の中で生活が完結するため、
         床下だけを処理しても解決しないことがあります。小屋裏や建具から木くず（糞粒）が落ちている場合は、
         床下点検だけで終わらせず、加害箇所の特定から相談してください。
+        糞の見分け方は<Link href="/articles/shiroari-fun/">シロアリのふん</Link>でご説明しています。
       </p>
 
       <h2>羽アリを見つけた場合は、まず種類をご確認ください</h2>
@@ -227,6 +228,9 @@ export default function Page() {
         羽アリは、シロアリかクロアリかによって対応が大きく異なります。触角の形・胴のくびれ・羽の大きさで判別できます。
         手順は<Link href="/articles/hane-ari-mikiwake/">羽アリの見分け方</Link>にまとめました。
         見つけた<strong>時間帯（昼か夜か）</strong>も種類を判断する手がかりとなるため、記録しておくことをおすすめします。
+      </p>
+      <p>
+        羽アリが巣立った後の女王・王、卵、幼虫については、<Link href="/articles/shiroari-joou/">シロアリの女王</Link>・<Link href="/articles/shiroari-tamago/">シロアリの卵</Link>・<Link href="/articles/shiroari-youchuu/">シロアリの幼虫</Link>でご説明しています。
       </p>
 
       <FAQ items={faqs} />
