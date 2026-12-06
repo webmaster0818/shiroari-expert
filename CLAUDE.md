@@ -183,3 +183,11 @@
 ### 2026-12-06 higai-shoujou 出典なしの断定4か所（11/29 報告分）
 - 蟻道「最も確実な被害のサイン」・FAQ「蟻道を破壊すると内部から出てくる」・中空音「外側だけを残す習性」「わずかな力で柱が崩れる」・まとめ「築10年以上で点検歴がない住宅は無料の現地調査を」→ 東京都保健医療局「シロアリ」・川崎市PDF・さいたま市・協会Q&A 2252/2675（12/6 取得）の記述に置換、裏付けのない部分は削除。見出し・FAQ・セルフチェックの「中空音」→「空洞音」。articles.ts description「柱の中空音」は TOP カード連動（TOP 12/2 変更）のため未変更
 - src e63d138 ／ deploy 6cac1f5b。precheck 全項目OK・可視差分1ページ・felmat 12→12。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-06/
+
+### 2026-12-07 深夜02時 kwexp 初作成5本（競合 otasuke-honpo・shiroari-ichiban・12/6 自動採用）
+- 既存 /articles/ の know 型で5本：shiroari-joou（女王）・shiroari-kujo-hitsuyou-nai（駆除 必要ない＝断定せず協会Q&A 2665/2673/2664/2674/2675/2654/2677/2716 の状況別表）・shiroari-youchuu（幼虫）・shiroari-tamago（卵）・shiroari-fun（ふん）。articles.ts に category「生態」を追加
+- 出典（12/7 取得）：協会Q&A（1816・1822・1824・1826・1787・2669 ほか）、秋田市・さいたま市・川崎市PDF・名古屋市衛生研究所・東京都保健医療局・中野区、京都大学 研究成果（2014-11-18 卵門・2024-05-22 女王継承・2018-10-03 ナカジマシロアリ）、科研費報告書 21687002（卵擬態菌核菌・機関番号14301＝京大）。費用は書いていない
+- 確認できず書かなかったこと：ヤマトシロアリ女王の寿命・産卵数、アリの幼虫の形態の説明
+- 内部リンク：TOP 一覧（自動）、shurui-bunpu→ふん・女王・卵・幼虫、chikunensu-meyasu→必要ない、新記事どうし。sitemap 5行追加（lastmod 12-07）・TOP lastmod 12-07
+- skip：シロアリに似た虫（hane-ari-mikiwake と近い・朝に確認）・羽アリ 駆除（jibun-de）・シロアリ 防除（baria-beito/yobou）・床下 湿気対策（yobou）・シロアリ 大きさ（shurui-bunpu/hane-ari）
+- src c1fe7db ／ deploy a73d2326。precheck 全項目OK（76p）・heading-lint 0件・trust-audit 指摘0・本番5URL 200/h1 一致
