@@ -191,3 +191,11 @@
 - 内部リンク：TOP 一覧（自動）、shurui-bunpu→ふん・女王・卵・幼虫、chikunensu-meyasu→必要ない、新記事どうし。sitemap 5行追加（lastmod 12-07）・TOP lastmod 12-07
 - skip：シロアリに似た虫（hane-ari-mikiwake と近い・朝に確認）・羽アリ 駆除（jibun-de）・シロアリ 防除（baria-beito/yobou）・床下 湿気対策（yobou）・シロアリ 大きさ（shurui-bunpu/hane-ari）
 - src c1fe7db ／ deploy a73d2326。precheck 全項目OK（76p）・heading-lint 0件・trust-audit 指摘0・本番5URL 200/h1 一致
+
+### 2026-12-07 深夜04時 kwexp 5本（競合 otasuke-honpo・shiroari-ichiban）
+- 既存 /articles/ の know 型で5本：shiroari-betakiso（ベタ基礎＝協会Q&A 2678/2683/2658/1809/2252・仕様書 令和8年10月版の土壌処理(2)・地域別適用区分・解説4/6）・shiroari-su（巣＝協会1824/1816/1826/2666/2687/2669・秋田市・中野区・東京都・名古屋市衛研・川崎市の種類別比較表）・shiroari-yakuzai（薬剤＝協会「薬剤認定の流れ」＋認定登録製品一覧 令和8年9月28日現在を区分・剤形・有効成分で集計＋Q&A 薬剤に関すること）・shiroari-chintai（賃貸＝協会2710/2713/2737/2715/2669・e-Gov 民法606/607の2/611/615・建築基準法8条）・shiroari-housan（ホウ酸＝協会2640・日本木材保存協会 認定登録製品一覧 2026/10/1付を集計：表面処理用 附属書A 15製品すべてホウ素系、しろあり協会の一覧にはホウ酸0）
+- 費用は書いていない。製品名は出さず件数のみ。確認できず書かなかったこと：剤形略号（MC・FL）の定義、賃貸の費用負担の個別判断、ホウ酸の土壌処理への適否（協会の資料なし）
+- 内部リンク：chikunensu→betakiso、shurui-bunpu→su、baria-beito→yakuzai・housan、kujo-hitsuyou-nai→chintai、新記事どうし。sitemap 5行追加（lastmod 12-07）
+- skip：蟻道（higai-shoujou と重複）・シロアリ ゴキブリ（本文が足りない）・天敵（一次情報なし）・成虫（joou ほかと重複）・マンション（本文が足りない・朝に確認）
+- 1回目のビルドは next/font/google の一時エラーで失敗→再ビルドで成功。巣の title を「決まった形の巣を作らず」に修正して再 deploy
+- src a36430e・bc76dfc ／ deploy 460d40d8・78505bc3。precheck 全項目OK（81p）・heading-lint 0件・trust-audit 指摘0・felmat 10→10・本番5URL 200/h1 一致
