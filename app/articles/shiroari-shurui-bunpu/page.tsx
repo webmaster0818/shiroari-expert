@@ -231,6 +231,7 @@ export default function Page() {
       </p>
       <p>
         種類ごとの巣の違いは<Link href="/articles/shiroari-su/">シロアリの巣</Link>で、羽アリが巣立った後の女王・王、卵、幼虫については、<Link href="/articles/shiroari-joou/">シロアリの女王</Link>・<Link href="/articles/shiroari-tamago/">シロアリの卵</Link>・<Link href="/articles/shiroari-youchuu/">シロアリの幼虫</Link>でご説明しています。
+        イエシロアリ・アメリカカンザイシロアリの原産や侵入経路は<Link href="/articles/shiroari-gairaishu/">外来種のシロアリ</Link>をご覧ください。
       </p>
 
       <FAQ items={faqs} />

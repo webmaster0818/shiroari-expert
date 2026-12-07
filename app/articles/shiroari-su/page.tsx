@@ -148,6 +148,7 @@ export default function Page() {
         業者を待つ間について、協会は、虫が逃げてしまうためできればそのままにし、殺虫剤を使う場合は出てきた箇所を記録して虫を袋などに保管し業者に見せるよう案内しています（
         <a href={faq(2669)} target="_blank" rel="noopener noreferrer">協会Q&amp;A</a>）。
         業者への相談の進め方は<Link href="/articles/shiroari-gyousha-erabikata/">シロアリ駆除業者の選び方</Link>をご覧ください。
+        隣の家や空き家でシロアリが出た場合は<Link href="/articles/shiroari-tonari-no-ie/">隣の家にシロアリが出たら</Link>でご説明しています。
       </p>
       <p className="text-sm">
         出典：公益社団法人日本しろあり対策協会「シロアリQ&amp;A」、秋田市、中野区、東京都保健医療局、名古屋市衛生研究所、川崎市（いずれも2026年12月7日確認）

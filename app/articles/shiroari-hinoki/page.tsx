@@ -158,6 +158,7 @@ export default function Page() {
         木材に使うホウ酸系の薬剤は<Link href="/articles/shiroari-housan/">シロアリ対策のホウ酸</Link>で、
         協会が認定している防除薬剤は<Link href="/articles/shiroari-yakuzai/">シロアリ駆除の薬剤</Link>でご説明しています。
         ウッドデッキなど屋外の木材は<Link href="/articles/shiroari-niwaki/">庭木・ウッドデッキのシロアリ</Link>をご覧ください。
+        シロアリが木材のセルロースを分解するしくみは<Link href="/articles/shiroari-cellulose/">シロアリはなぜ木を食べられる？</Link>でご説明しています。
       </p>
 
       <FAQ items={faqs} />

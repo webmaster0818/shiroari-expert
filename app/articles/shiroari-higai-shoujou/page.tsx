@@ -169,7 +169,7 @@ export default function Page() {
       <p>
         シロアリ被害は<strong>早期発見が費用と被害規模の両方を抑える</strong>最大のポイントです。蟻道・空洞音・床の沈み・羽アリの群飛など、初期サインを見逃さず、定期的な床下点検で被害の進行を防いでください。日本しろあり対策協会は、これまで点検で異常がなかった住宅についても、建物に侵入してくるかどうかは確率の要素もあり、今まで大丈夫だからといって明日来ない保証はないとしています（
         <a href="https://www.hakutaikyo.or.jp/faq/2675.html" target="_blank" rel="noopener noreferrer">日本しろあり対策協会 Q&amp;A（築30年の住宅の予防施工）</a>
-        ・2026年12月6日確認）。点検の時期は<a href="/articles/shiroari-tenken-jiki/">シロアリ点検はいつ受ける？</a>をご覧ください。
+        ・2026年12月6日確認）。点検の時期は<a href="/articles/shiroari-tenken-jiki/">シロアリ点検はいつ受ける？</a>をご覧ください。被害と地震時の建物の倒壊について公的資料に書かれていることは<a href="/articles/shiroari-ie-toukai/">シロアリで家は倒壊する？</a>で整理しています。
       </p>
 
       <FAQ items={faqs} />

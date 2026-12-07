@@ -121,6 +121,7 @@ export default function Page() {
         業者を待つ間は虫が逃げてしまうためできればそのままにし、殺虫剤を使う場合は出てきた箇所を記録して虫を袋などに保管し業者に見せること（
         <a href={faq(2669)} target="_blank" rel="noopener noreferrer">協会Q&amp;A</a>）を案内しています。
         業者への相談の進め方は<Link href="/articles/shiroari-gyousha-erabikata/">シロアリ駆除業者の選び方</Link>をご覧ください。
+        卵認識フェロモン・女王フェロモン・兵隊フェロモンの成分は<Link href="/articles/shiroari-pheromone/">シロアリのフェロモン</Link>で整理しています。
       </p>
       <p className="text-sm">
         出典：京都大学「研究成果」、科学研究費助成事業 研究成果報告書（課題番号 21687002）、公益社団法人日本しろあり対策協会「シロアリQ&amp;A」、名古屋市衛生研究所、さいたま市（いずれも2026年12月7日確認）
