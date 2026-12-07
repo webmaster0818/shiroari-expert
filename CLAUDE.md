@@ -199,3 +199,7 @@
 - skip：蟻道（higai-shoujou と重複）・シロアリ ゴキブリ（本文が足りない）・天敵（一次情報なし）・成虫（joou ほかと重複）・マンション（本文が足りない・朝に確認）
 - 1回目のビルドは next/font/google の一時エラーで失敗→再ビルドで成功。巣の title を「決まった形の巣を作らず」に修正して再 deploy
 - src a36430e・bc76dfc ／ deploy 460d40d8・78505bc3。precheck 全項目OK（81p）・heading-lint 0件・trust-audit 指摘0・felmat 10→10・本番5URL 200/h1 一致
+
+### 2026-12-07 kuchu-hiyou 出典なしの断定4か所（11/30 報告分）
+- FAQ1 ベイト「年間契約型で施工リスクが低い」→協会Q&A 2682 原文＋業者に確認／土壌処理「坪単価に含むのが一般的」→業者により異なる・見積書で確認＋Q&A 2703／「最低でも2〜3社」→国民生活センター 2025-03-04（複数社から見積もりを比較・検討）／確認方針「複数社の公開情報と整合性を確認」→掲載方針と出典の記載に。会員名簿の2文（okina 判断待ち）は未変更
+- src 1d4cf5c ／ deploy bdfd366c。precheck 全項目OK・可視差分1ページ・felmat 12→12。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-07/
