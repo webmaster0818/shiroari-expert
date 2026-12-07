@@ -109,6 +109,9 @@ export default function Page() {
         <li>雨水が溜まる場所の改善（排水ルートの確保）</li>
         <li>建物外周のコンクリート・束石の点検（亀裂は侵入経路になる）</li>
       </ul>
+      <p>
+        庭木・切り株・ウッドデッキについての協会と自治体の記載は<a href="/articles/shiroari-niwaki/">庭木・ウッドデッキのシロアリ</a>で、木材の樹種と耐蟻性は<a href="/articles/shiroari-hinoki/">ヒノキはシロアリに強い？</a>でご説明しています。
+      </p>
 
       <h2>バリア工法とベイト工法、予防としての比較</h2>
       <table>

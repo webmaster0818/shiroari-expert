@@ -239,7 +239,7 @@ export default function Page() {
         <a href="https://www.pref.tokushima.lg.jp/file/attachment/431187.pdf" target="_blank" rel="noopener noreferrer">
           徳島県立工業技術センター・京都大学木質科学研究所「徳島すぎ土台角の耐蟻性評価―イエシロアリによる選択食害試験―」（PDF）
         </a>
-        （2026-11-25確認）
+        （2026-11-25確認）。住宅の基準での樹種の扱いは<Link href="/articles/shiroari-hinoki/">ヒノキはシロアリに強い？</Link>でご説明しています。
       </p>
     </ArticleLayout>
   );
