@@ -203,3 +203,11 @@
 ### 2026-12-07 kuchu-hiyou 出典なしの断定4か所（11/30 報告分）
 - FAQ1 ベイト「年間契約型で施工リスクが低い」→協会Q&A 2682 原文＋業者に確認／土壌処理「坪単価に含むのが一般的」→業者により異なる・見積書で確認＋Q&A 2703／「最低でも2〜3社」→国民生活センター 2025-03-04（複数社から見積もりを比較・検討）／確認方針「複数社の公開情報と整合性を確認」→掲載方針と出典の記載に。会員名簿の2文（okina 判断待ち）は未変更
 - src 1d4cf5c ／ deploy bdfd366c。precheck 全項目OK・可視差分1ページ・felmat 12→12。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-07/
+
+### 2026-12-07 20時 kwexp 5本（競合 otasuke-honpo・shiroari-ichiban）
+- 既存 /articles/ の know 型で5本：shiroari-haneari-dokokara（羽アリ どこから＝協会Q&A 2277/2710/2673/2664/2650/1826/1809/2665/2670・川崎市PDF・東京都・名古屋市衛研の記載を場所別に表）・shiroari-hinoki（ヒノキ＝協会2661/2672・評価方法基準 令和6年改正 第5の3-1(3)イ①b 等級3の土台の樹種列挙・JAS 0600:2025 のD1樹種・徳島県工技セ/京大 イエシロアリ食害試験の表）・shiroari-niwaki（庭木・ウッドデッキ＝協会1809/2663/2671/2672/1826・名古屋市衛研・板橋区・大阪市港区・川崎市・秋田市・東京都）・shiroari-bojo-sekoushi（しろあり防除施工士＝協会2707/2708・施工士規程 第3条/第4条・受験案内・更新案内＋「しろあり防除施工士をさがす」〔令和8年6月1日現在〕を47都道府県で検索し件数を集計：計2,999件・登録番号重複除き2,998名）・shiroari-hashira-hoshu（柱の補修＝仕様書 令和8年10月版 Ⅱ 4(1)(2)・5(7)(9)(10)・解説7/9＋協会2686/2691/2693/2694/2692/2687/2684）
+- 費用は書いていない（施工士の受講料等は協会ページの掲載額＋令和4年スケジュール併載の注記）。施工士の氏名・事業所は載せず件数のみ
+- 内部リンク：hane-ari-mikiwake→羽アリ どこから、yobou→庭木・ヒノキ、higai-shoujou→柱の補修、gyousha-erabikata→施工士、shurui-bunpu→ヒノキ、新記事どうし。sitemap 5行追加（lastmod 12-07）
+- skip：シロアリ 生態（joou/su/youchuu ほかと重複）・コンクリート（betakiso）・大量発生（hane-ari-mikiwake の群飛）・原因（yobou）・寿命（joou）・見つけたら（higai-shoujou/hane-ari）・どこにいる（su・tenken-jiki FAQ）・黒い羽アリ（hane-ari-mikiwake）・リフォーム（chikunensu-meyasu のリフォーム時節）・冬（tenken-jiki FAQ）・ベランダ 羽アリ（今回の haneari-dokokara と重複）・ウッドチップ（一次情報なし）・羽アリ 10月（hane-ari-mikiwake の群飛時期）・シロアリに強い木材（今回の hinoki と重複）・段ボール（本文が足りない）
+- 確認できず書かなかったこと：庭木そのものの駆除方法・切り株の処分方法（公的資料なし）、部材交換・補強の工法と費用
+- src a22a837 ／ deploy 48e92f37。precheck 全項目OK（86p）・heading-lint 0件・trust-audit 新規5URL 指摘0（既存 area 型の C9 のみ）・本番5URL 200/h1 一致
