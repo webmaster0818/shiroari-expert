@@ -41,7 +41,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-11-28">
+    <ArticleLayout meta={meta} updatedAt="2026-12-08">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリの被害は床下から進行することが多く、川崎市は、シロアリ発見のポイントとして、直射日光が当たらない部分や床下に蟻道（ぎどう）があるかの確認を挙げています（<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」</a>・2026年11月28日確認）。点検が無料かどうかは業者により異なるため、依頼前にご確認ください。あわせて、無料の意味・契約義務の有無・悪質な訪問販売の見分け方を知っておくことで、安心して点検を受けられます。本記事では費用相場と注意点を整理します。
@@ -86,7 +86,7 @@ export default function Page() {
       </p>
       <h3>2. 複数社の点検を受けて比較</h3>
       <p>
-        1社の点検結果だけで判断せず、最低でも2〜3社で点検と見積もりを比較することをおすすめします。被害規模の判定が業者によって異なる場合があるため、相見積もりによって判断の精度を高められます。
+        1社の点検結果だけで判断せず、複数社の点検・見積もりを比較してください。国民生活センターは害虫駆除のトラブルについて「複数社から見積もりを取って比較・検討する前提で話を聞くことが大切です」と呼びかけています（<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="noopener noreferrer">国民生活センター</a>・2026年12月8日確認）。
       </p>
       <h3>3. 見積書の項目を確認</h3>
       <p>
