@@ -96,6 +96,7 @@ export default function Page() {
         特に発泡スチロールや発泡ウレタン系の断熱材は木材より好んで加害され、軟らかい鉛や薄板の金属、煉瓦やコンクリートに穴をあけることもあるとしています（
         <a href={faq(1809)} target="_blank" rel="noopener noreferrer">協会Q&amp;A</a>）。
         セルロースを含む木材だけが被害を受けるわけではないため、断熱材や基礎まわりも点検の対象になります。
+        断熱材の種類ごとの注意点は<Link href="/articles/shiroari-dannetsuzai/">断熱材とシロアリ</Link>でご説明しています。
         基礎断熱の住宅の注意点は<Link href="/articles/shiroari-betakiso/">ベタ基礎とシロアリ</Link>で、
         木の種類による食べられやすさは<Link href="/articles/shiroari-hinoki/">ヒノキはシロアリに強い？</Link>でご説明しています。
       </p>
