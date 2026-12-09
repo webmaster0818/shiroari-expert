@@ -46,7 +46,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-12-06">
+    <ArticleLayout meta={meta} updatedAt="2026-12-09">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ被害は、外観からは見えにくい場所で進行することが多く、気づいた時には住宅の構造強度に影響しているケースもあります。本記事では、<strong>床下・柱・畳・天井裏で起こる初期サイン</strong>と、防蟻処理の効果期間と再施工の目安、自宅でできるセルフチェック手順を整理します。
