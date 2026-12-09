@@ -11,7 +11,7 @@ const meta: ArticleMeta = {
   slug: "shiroari-110",
   shortTitle: "シロアリ110番の口コミ",
   title:
-    "シロアリ110番の口コミ・評判は？加盟店の仕組み・料金・保証を公式情報とレビューで検証【2026年11月】",
+    "シロアリ110番の口コミ・評判は？加盟店の仕組み・料金・保証を公式情報とレビューで検証【2026年12月】",
   description:
     "シロアリ110番の良い口コミ・気になる口コミを出典付きで整理。施工は加盟店が行う取次ぎ型の仕組み、1㎡1,320円・66㎡以下一律88,000円の料金と含まれる範囲、保証、平均費用まで公式情報で解説します。",
   category: "口コミ",
@@ -58,6 +58,16 @@ const faqs: FaqItem[] = [
     question: "被害が一部だけでも、その部分だけ頼めますか？",
     answer:
       "公式では、被害の拡大を防ぐため部分施工はできず建物全体を施工すると案内されています。66㎡以下は一律88,000円（税込）です。",
+  },
+  {
+    question: "料金は敷地面積と施工した面積のどちらで計算しますか？",
+    answer:
+      "公式サイトのよくある質問では「実際に駆除を行った平米で料金を計算」すると案内されています。最低金額は66平米80,000円（税込88,000円）で、建物全体の駆除を行うとされています。対応エリア・加盟店により記載の価格で対応できない場合があるとの注記があるため、施工する面積と金額は見積書でご確認ください（2026年12月10日確認）。",
+  },
+  {
+    question: "使用する薬剤の安全性や効果の期間はどう案内されていますか？",
+    answer:
+      "公式サイトのよくある質問では、日本しろあり対策協会で認定された薬剤を使用し、施工後であれば薬剤処理をした部分に触れても問題ないと案内されています。薬剤の効果は「通常、5年程度」で、薬剤の種類によって若干異なるとされています（2026年12月10日確認）。小さなお子様やペット、化学物質に敏感なご家族がいる場合は、使用する薬剤の名称と施工時の注意点を、見積もりの段階で加盟店にご確認ください。",
   },
   {
     question: "見積もり後に追加料金はかかりますか？",
@@ -128,7 +138,7 @@ const TOC = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} basePath="reviews" updatedAt="2026-11-30">
+    <ArticleLayout meta={meta} basePath="reviews" updatedAt="2026-12-10">
       <FaqJsonLd items={faqs} />
 
       {/* 目次 */}
@@ -150,6 +160,11 @@ export default function Page() {
         シロアリ110番は、<strong>{p.operator}</strong>が運営する
         シロアリ駆除のマッチング型サービスです。{p.tagline}。
         全国に問い合わせ窓口を持ち、依頼が入ると地域の加盟店が現地調査・施工を担当する仕組みになっています。
+      </p>
+      <p>
+        公式サイトでは、同社に寄せられたシロアリ被害のデータをもとに都道府県別の発生状況を指数化した「
+        <a href="https://www.sharing-tech.co.jp/shiroari/report/" target="_blank" rel="noopener noreferrer">シロアリ発生指数</a>
+        」を公開しています。2026年度は4月17日〜8月31日に平日11時に更新され、現在は被害のピークを過ぎたため更新を停止しており、2027年4月ごろに再開予定と案内されています（2026年12月10日確認）。運営会社が自社のデータから算出した指数であり、公的な統計ではない点にご留意ください。
       </p>
 
       <figure className="not-prose my-6 text-center">
@@ -274,6 +289,42 @@ export default function Page() {
       </div>
       <p className="text-xs text-muted">
         ※ 金額は公式の表示にもとづく目安です。被害状況・床面積・建物構造で変動し、金額を保証するものではありません。
+      </p>
+      <p>
+        公式サイトのよくある質問では、料金は敷地面積ではなく<strong>実際に駆除を行った平米</strong>で計算すると案内されています（最低金額は66平米80,000円・税込88,000円）。
+        また公式の料金ページには、次の3件の施工事例が金額つきで掲載されています。同じ約82㎡でも、予防と駆除で金額が異なります。
+      </p>
+      <div className="not-prose overflow-x-auto my-6">
+        <table className="w-full text-sm border-collapse bg-white">
+          <thead>
+            <tr className="bg-muted-bg">
+              <th className="text-left p-3 border-b border-border">地域</th>
+              <th className="text-left p-3 border-b border-border">施工内容</th>
+              <th className="text-left p-3 border-b border-border">面積（公式の表記）</th>
+              <th className="text-left p-3 border-b border-border">築年数</th>
+              <th className="text-left p-3 border-b border-border">施工費用（税込）</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ["兵庫県高砂市", "シロアリ予防", "約58㎡", "12年", "88,000円"],
+              ["京都府木津川市", "シロアリ予防", "約82㎡", "50年", "110,000円"],
+              ["愛知県岡崎市", "シロアリ駆除", "約82㎡", "45年", "165,000円"],
+            ].map(([area, kind, size, age, fee]) => (
+              <tr key={area} className="border-b border-border">
+                <td className="p-3">{area}</td>
+                <td className="p-3">{kind}</td>
+                <td className="p-3">{size}</td>
+                <td className="p-3">{age}</td>
+                <td className="p-3 font-bold text-primary-dark">{fee}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="text-xs text-muted">
+        ※ 出典：<a href="https://www.sharing-tech.co.jp/shiroari/price/" target="_blank" rel="noopener noreferrer" className="underline">シロアリ110番 公式・料金</a>（施工事例）／
+        <a href="https://www.sharing-tech.co.jp/shiroari/" target="_blank" rel="noopener noreferrer" className="underline">公式トップ・よくあるご質問</a>（2026年12月10日確認）。いずれも戸建て住宅の事例で、面積は公式の表記（敷地面積）のまま掲載しています。
       </p>
 
       <h2 id="include">料金に含まれるもの・含まれないもの</h2>
