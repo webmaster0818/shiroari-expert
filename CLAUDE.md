@@ -231,3 +231,7 @@
 - skip：枕木（niwaki）・音（higai-shoujou）・土の中（su）・ホワイトウッド（hinoki）・羽を落とす（joou/haneari-dokokara）・布基礎（betakiso）・フローリング（higai-shoujou）・屋根裏（gairaishu/su）（既存と重複）／羽アリ 寿命・光・進行速度（一次情報なし）／勘定科目・空き家（朝に確認）／洗濯物（一次情報なし・臭いのFAQで対応）
 - trust-audit は check_page 直呼び（out/ 上書きなし）：新規3URL・リンク追加3URL 指摘0
 - src 1ff854c ／ deploy e8293e4f。precheck 全項目OK（94p）・heading-lint 0件・felmat 10→10
+
+### 2026-12-09 higai-shoujou 説明文（articles.ts・TOP カード連動）
+- 「床のきしみ、柱の中空音、畳の沈み、蟻道…から早期に発見できます」→東京都保健医療局「シロアリ」（床が沈む・木材をたたくと空洞音・蟻道）どおり「東京都保健医療局は床の沈み、木材をたたいたときの空洞音、蟻道を挙げています」。きしみ・早期発見の断定は削除。TOP は 12/2 変更から7日経過
+- src 872f03a ／ deploy c3bfbe42。precheck 全項目OK（94p）・可視差分2/98（記事＋TOP）・felmat 12→12。「中空音」他1（chuuko）・「床のきしみ」他5 は件数のみ。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-09/
