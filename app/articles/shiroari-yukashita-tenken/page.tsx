@@ -130,6 +130,10 @@ export default function Page() {
         <li><strong>契約・施工日の決定</strong>：納得した上で契約</li>
         <li><strong>施工後の保証書受領</strong>：保証期間と保証の範囲が書かれた保証書を必ず受領</li>
       </ol>
+      <p>
+        依頼から施工後の記録・再処理までの流れを日本しろあり対策協会の仕様書と安全管理基準で整理した記事は
+        <a href="/articles/shiroari-kujo-nagare/">シロアリ駆除の流れ</a>をご覧ください。
+      </p>
 
       <h2>有料点検を選ぶべきケース</h2>
       <p>

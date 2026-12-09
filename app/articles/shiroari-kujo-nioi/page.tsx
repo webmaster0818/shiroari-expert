@@ -112,6 +112,7 @@ export default function Page() {
         <a href={faq(2646)} target="_blank" rel="noopener noreferrer">協会Q&amp;A</a>）。
         ベイト工法と薬剤を散布する工法との違いは<Link href="/articles/shiroari-baria-beito/">バリア工法とベイト工法の違い</Link>でご説明しています。
         新生児やアレルギーのある家族がいる場合の協会の回答は<Link href="/articles/shiroari-yakuzai/">シロアリ駆除の薬剤</Link>で整理しています。
+        現地調査から施工後の記録までの全体の流れは<Link href="/articles/shiroari-kujo-nagare/">シロアリ駆除の流れ</Link>をご覧ください。
       </p>
 
       <h2>室内の空気についての法令</h2>
