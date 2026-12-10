@@ -77,7 +77,7 @@ export default function Page() {
   const ie = AREAS.filter((a) => a.ie === "yes").map((a) => a.pref);
   const check = AREAS.filter((a) => a.ie === "check").map((a) => a.pref);
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-11-25">
+    <ArticleLayout meta={meta} updatedAt="2026-12-10">
       <FaqJsonLd items={faqs} />
       <p>
         日本で確認されているシロアリの種類は、資料によって<strong>18〜22種</strong>と幅があります
@@ -86,6 +86,13 @@ export default function Page() {
         近年は乾いた木材を食べる<strong>アメリカカンザイシロアリ</strong>の被害も増えています。
         南西諸島では<strong>ダイコクシロアリ</strong>も対象です。
         種類によって<strong>分布も羽アリが飛ぶ時期も異なり</strong>、取り違えると点検の時期や対策の方法が適切でなくなるおそれがあります。
+      </p>
+      <p>
+        シロアリの羽アリと<strong>クロアリ（アリ）の羽アリの違い</strong>は、触角・胴・翅の3点です。
+        シロアリは触角がじゅず状、胴がずん胴、前後の翅がほぼ同じ大きさで、アリは触角が「く」の字形、胴がくびれ、前翅が後翅より大きくなります（
+        <a href="https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/pet-doubutsu/shiroari.html" target="_blank" rel="noopener noreferrer">中野区「シロアリについて」</a>・
+        <a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>）。
+        写真つきの手順は<Link href="/articles/hane-ari-mikiwake/">羽アリの見分け方</Link>をご覧ください。
       </p>
 
       <h2>建築物を加害する主な種類</h2>

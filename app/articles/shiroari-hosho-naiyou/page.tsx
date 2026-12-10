@@ -44,13 +44,18 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-12-01">
+    <ArticleLayout meta={meta} updatedAt="2026-12-10">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ駆除の見積書には、多くの場合「5年保証」と記載されています。
         ただし、<strong>保証の内容は会社ごとに異なります</strong>。
         同じ「5年保証」でも、再発時に無料で再施工するのみのものと、
         食害を受けた木材の修繕費まで含むものがあります。そのため、年数だけで比較することはおすすめできません。
+      </p>
+      <p>
+        なお、シロアリ駆除を<strong>何年おきに行うかの目安は5年</strong>です。日本しろあり対策協会は、薬剤が5年の効果を目処に作られているため、確実に防ぐには5年ごとの施工を勧めています（
+        <a href="https://www.hakutaikyo.or.jp/faq/2679.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A</a>、2026-11-23確認）。
+        保証期間の5年は、この再施工の目安と重なっています。
       </p>
 
       <h2>保証で確認すべき4つの項目</h2>
