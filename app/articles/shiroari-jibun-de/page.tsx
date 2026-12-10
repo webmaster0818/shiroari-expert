@@ -46,7 +46,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-12-05">
+    <ArticleLayout meta={meta} updatedAt="2026-12-10">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリは住宅構造材を加害する害虫ですが、被害規模によっては自分で対応できる範囲もあります。本記事では、<strong>DIYで対応できる範囲と、専門業者に依頼すべき目安</strong>を区分し、市販薬剤の正しい使い方と注意点をご説明します。
@@ -119,13 +119,12 @@ export default function Page() {
         <li>使用後の容器は自治体の指示に従って廃棄する。</li>
       </ol>
 
-      <h2>業者への依頼が必要となる5つのサイン</h2>
+      <h2>業者への依頼が必要となる4つのサイン</h2>
       <ol>
         <li><strong>床の沈み・浮き</strong>：東京都保健医療局は被害に気づくサインとして床が沈むことを、川崎市は被害が進むと床が浮いてくることを挙げています（<a href="https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/eisei/yomimono/nezukon/shiroari" target="_blank" rel="noopener noreferrer">東京都保健医療局「シロアリ」</a>・<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>・2026年12月5日確認）。</li>
         <li><strong>木材を叩いた時の空洞音</strong>：東京都保健医療局は被害に気づくサインとして、木材をたたくと空洞音がすることを挙げています。川崎市は、シロアリが木材の表面を薄く残して内部を食い荒らし、空洞化させると説明しています（<a href="https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/eisei/yomimono/nezukon/shiroari" target="_blank" rel="noopener noreferrer">東京都保健医療局「シロアリ」</a>・<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>・2026年12月5日確認）。</li>
         <li><strong>蟻道（ぎどう）の発見</strong>：川崎市は発見のポイントとして、直射日光が当たらない部分や床下に土で作ったトンネル状の蟻道があるかの確認を挙げています。アリ類も蟻道を作りますが、シロアリのものよりもろく手で簡単に落ちます（<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>・2026年11月27日確認）。</li>
         <li><strong>羽アリの飛来</strong>：東京都保健医療局は、羽アリの飛翔が見られた近くではシロアリによる被害がある可能性があるとしています（<a href="https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/eisei/yomimono/nezukon/shiroari" target="_blank" rel="noopener noreferrer">東京都保健医療局「シロアリ」</a>・2026年11月27日確認）。</li>
-        <li><strong>畳の沈み・床鳴り</strong>：和室の畳下まで被害が拡大している可能性。</li>
       </ol>
 
       <h2>業者へ依頼する前の準備</h2>
