@@ -250,3 +250,7 @@
 - skip：シロアリ ダンボール（協会Q&A検索0件・研究機関の一次情報なし＝12/7「段ボール」と同じ判断）＝queue 空欄0
 - trust-audit は check_page 直呼び（out/ 上書きなし）：新規1URL・リンク追加3URL 指摘0
 - src 4aa9cd8 ／ deploy 702f4ef0。precheck 全項目OK（95p）・heading-lint 0件
+
+### 2026-12-10 ②okina jibun-de サイン5 削除（12/9 宣言どおり）
+- 「業者への依頼が必要となる5つのサイン」の5「畳の沈み・床鳴り：和室の畳下まで被害が拡大している可能性。」を削除（東京都保健医療局「シロアリ」・川崎市「シロアリ」PDF とも「畳」「床鳴り」の記載なし・12/10再取得で確認）→h2「4つのサイン」。updatedAt・sitemap lastmod 12-10
+- src 49274c1 ／ deploy 47da1a03。precheck 全項目OK（95p）・可視差分1/98。FAQ「市販品」「群飛」等の出典なし残りは件数のみ。higai-shoujou h3「4. 畳の沈み・床鳴り」1 も件数のみ。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-10/
