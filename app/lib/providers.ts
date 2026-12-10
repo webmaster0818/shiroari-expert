@@ -26,7 +26,7 @@ export const PROVIDERS: Provider[] = [
     slug: "shiroari-110",
     name: "シロアリ110番",
     url: "https://www.sharing-tech.co.jp/shiroari/",
-    operator: "シェアリングテクノロジー株式会社（東証上場）",
+    operator: "シェアリングテクノロジー株式会社",
     tagline: "全国対応・日本しろあり対策協会の標準仕様書に沿った施工（公式記載）",
     features: [
       "全国47都道府県の加盟店ネットワーク（公式記載）",
