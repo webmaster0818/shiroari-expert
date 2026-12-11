@@ -41,7 +41,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-11-22">
+    <ArticleLayout meta={meta} updatedAt="2026-12-11">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ点検の時期は、<strong>羽アリが発生する時期から逆算する</strong>と決めやすくなります。
@@ -96,11 +96,14 @@ export default function Page() {
 
       <h2>点検の前にご自身で確認しておくこと</h2>
       <ul>
-        <li>浴室・洗面所まわりの床に沈み、きしみがないか</li>
+        <li>台所・洗面所・トイレ・浴室など水を使う場所の床に、沈み・浮きがないか</li>
         <li>基礎の外側や床下に蟻道（土でできた細いトンネル）がないか</li>
-        <li>玄関・勝手口の枠を軽く叩いて、中空の音がしないか</li>
+        <li>玄関まわりなどの木部を軽くたたいて、空洞音がしないか</li>
         <li>春〜初夏に羽アリを見たか。見た場合はその<strong>時間帯</strong>（昼か夜か）</li>
       </ul>
+      <p>
+        東京都保健医療局は、シロアリの被害の例として「床が沈んだり、木材をたたくと空洞音がしたり」すること、移動のために「蟻道」を作ることを挙げています（<a href="https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/eisei/yomimono/nezukon/shiroari" target="_blank" rel="noopener noreferrer">東京都保健医療局「シロアリ」</a>）。川崎市は、台所・洗面所・トイレ・浴室の床下や玄関まわりが被害を受けやすく、被害が進むと床が浮いてくるとしています（<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」</a>）（いずれも2026年12月11日確認）。
+      </p>
       <p>
         該当するものがあれば、点検時にお伝えください。症状の詳しい見方は
         <Link href="/articles/shiroari-higai-shoujou/">シロアリ被害の症状</Link>でご説明しています。
