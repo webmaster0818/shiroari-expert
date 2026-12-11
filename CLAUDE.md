@@ -261,3 +261,10 @@
 - 内部リンク：shiroari-fun→キクイムシ、higai-shoujou→腐った木、chuuko-juutaku-inspection→古民家、新記事どうし。sitemap 3行追加（lastmod 12-11）・TOP lastmod 12-11
 - trust-audit は check_page 直呼び（out/ 上書きなし）：新規3URL・リンク追加3URL 指摘0。precheck 全項目OK（98p）・heading-lint 0件・felmat 3→3
 - src b92be42 ／ deploy cc92f8c9。本番3URL 200/h1 一致（push 後約1分）。queue 空欄0
+
+### 2026-12-12 深夜02時 kwexp 1本（競合 shiroaritaisaku-partners・12/11 20:00 自動採用）
+- 既存 /articles/ の know 型で1本：shiroari-amamori（雨漏り シロアリ＝国総研975号 第Ⅲ章 1.2〔水分が腐朽・蟻害の最大要因・①雨水の浸入経路〕/2.2〔瑕疵事故の9割以上が雨漏り〕/6.3.3〔小屋組の蟻害は雨漏りがあればヤマトシロアリのみの地域でも発生し得る〕/表6.3.2・6.3.9・6.3.10/6.4⑥/6.6.2、第Ⅱ章 1.2.1〔16週間30%・腐朽菌が水分を生成〕/5.4.3〔屋根・開口部・笠木の取合い部〕、第Ⅵ章 1.1、協会仕様書 令和8年10月版 Ⅱ 4(2)・Ⅲ-1 2(1)⑥「雨漏りのする場所」、協会Q&A 1824/1826、東京都保健医療局「シロアリ」）
+- 既存 fukyu（腐朽と蟻害の見分け）・kominka（古民家）・chuuko-juutaku-inspection・hosho-naiyou（免責）とは、雨水の浸入経路・上階/小屋裏の蟻害の仕組み・点検箇所で書き分け。協会Q&A 87件に雨漏りの問答なし（雨は 1826「雨戸」のみ）。費用は書いていない
+- 内部リンク：fukyu→雨漏り・kominka→雨漏り。sitemap 1行追加（lastmod 12-12）・TOP lastmod 12-12
+- trust-audit は check_page 直呼び（out/ 上書きなし）：新規1URL・リンク追加2URL 指摘0。precheck 全項目OK（99p）・heading-lint 0件
+- src 52080e1 ／ deploy 15bcd167。queue 空欄0
