@@ -165,6 +165,7 @@ export default function Page() {
       <p>
         防除処理の履歴が分からない住宅で確認すべきことや、日本しろあり対策協会の蟻害・腐朽検査制度については
         <a href="/articles/shiroari-chikunensu-meyasu/">築年数別のシロアリ対策</a>でご説明しています。
+        築年数の古い伝統的な木造住宅（古民家）を購入する場合の注意点は<a href="/articles/shiroari-kominka/">古民家のシロアリ対策</a>をご覧ください。
       </p>
 
       <h2>まとめ：購入前の点検をおすすめします</h2>

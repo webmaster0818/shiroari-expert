@@ -161,7 +161,7 @@ export default function Page() {
         <li><strong>写真記録</strong>：被害箇所・蟻道・羽アリの写真を複数枚撮影。</li>
         <li><strong>業者の現地調査依頼</strong>：複数社で無料調査を依頼し、被害範囲と工事内容を確認。</li>
         <li><strong>書面見積もりの取得</strong>：使用薬剤・施工工程・保証条件を明記した見積もりを比較。</li>
-        <li><strong>必要に応じた被害材交換</strong>：構造強度に影響する場合は、駆除と合わせて木部交換を実施。穴をあけて薬剤を注入する処理と部材交換の注意点は<a href="/articles/shiroari-hashira-hoshu/">シロアリに食われた柱の補修</a>をご覧ください。</li>
+        <li><strong>必要に応じた被害材交換</strong>：構造強度に影響する場合は、駆除と合わせて木部交換を実施。穴をあけて薬剤を注入する処理と部材交換の注意点は<a href="/articles/shiroari-hashira-hoshu/">シロアリに食われた柱の補修</a>をご覧ください。水分で木が腐っているだけの場合との見分け方は<a href="/articles/shiroari-fukyu/">腐った木とシロアリ</a>で整理しています。</li>
         <li><strong>再発防止策の実施</strong>：床下換気・湿気対策・予防処理で再発リスクを最小化。</li>
       </ol>
 

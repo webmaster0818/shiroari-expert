@@ -110,6 +110,7 @@ export default function Page() {
       <p>
         床下で粒状のふんが見当たらないことは、ヤマトシロアリ・イエシロアリがいないことを意味しません。
         蟻道・空洞音・羽アリなどのサインは<Link href="/articles/shiroari-higai-shoujou/">シロアリ被害の症状</Link>でご確認ください。
+        小さな穴のまわりにきな粉のような細かい木の粉が出ている場合は、キクイムシ類の可能性もあります。違いは<Link href="/articles/shiroari-kikuimushi/">キクイムシとシロアリの違い</Link>でご説明しています。
       </p>
 
       <h2>ふんを見つけたときの対応</h2>
