@@ -30,9 +30,9 @@ export const metadata: Metadata = {
 
 const faqs: FaqItem[] = [
   {
-    question: "シロアリ110番の料金は相場と比べて安いですか？",
+    question: "シロアリ110番の料金はいくらですか？",
     answer:
-      "公式では1㎡あたり1,320円（税込）と明記されており、1㎡あたりの一般相場（おおむね2,000〜3,000円）と比べて安い水準です。ただし66㎡以下は一律88,000円（税込）のため、被害が狭い場合は割高に感じることがあります。運営会社の集計では2025年の施工4,468件の平均は192,838円でした。正確な金額は現地調査後の見積もりで確認してください。",
+      "公式では1㎡あたり1,320円（税込）と明記されています。ただし66㎡以下は一律88,000円（税込）のため、被害が狭い場合は割高に感じることがあります。運営会社の集計では2025年の施工4,468件の平均は192,838円でした。他社の料金は各社の公式サイトや見積もりで確認してください。正確な金額は現地調査後の見積もりで確認してください。",
   },
   {
     question: "シロアリ110番はどんな会社が運営していますか？",
@@ -122,7 +122,7 @@ const TOC = [
   ["about", "シロアリ110番とは（運営会社と基本情報）"],
   ["shikumi", "取次ぎ型の仕組み（施工・契約・保証は加盟店）"],
   ["rating", "口コミから見た総合評価"],
-  ["price", "料金と一般的な相場との比較"],
+  ["price", "料金と他社との比べ方"],
   ["include", "料金に含まれるもの・含まれないもの"],
   ["reviews", "実際の口コミ・評判（良い声・悪い声）"],
   ["official-voice", "公式ページに載っている不満の声（原文）"],
@@ -138,7 +138,7 @@ const TOC = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} basePath="reviews" updatedAt="2026-12-10">
+    <ArticleLayout meta={meta} basePath="reviews" updatedAt="2026-12-14">
       <FaqJsonLd items={faqs} />
 
       {/* 目次 */}
@@ -253,11 +253,11 @@ export default function Page() {
         ※ 出典：<a href="https://www.sharing-tech.co.jp/shiroari/shiroari110-reviews/" target="_blank" rel="noopener noreferrer" className="underline">シロアリ110番 公式・利用者の口コミ調査（2025年・498件）</a>（2026年10月14日確認）。運営会社による自社調査です。
       </p>
 
-      <h2 id="price">料金と一般的な相場との比較</h2>
+      <h2 id="price">料金と他社との比べ方</h2>
       <p>
         シロアリ110番の料金は、公式で<strong>1㎡あたり1,320円（税込）</strong>、<strong>66㎡以下は一律88,000円（税込）</strong>と明記されています。
-        一般的なシロアリ駆除の相場（1平方メートルあたり2,000〜3,000円程度）と比べても安い水準で、
         口コミでも「料金が明朗」「追加費用がなかった」という声が多く見られます。
+        他社の料金は、各社の公式サイトや見積もりで確認してください。
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">
@@ -265,14 +265,14 @@ export default function Page() {
             <tr className="bg-muted-bg">
               <th className="text-left p-3 border-b border-border">項目</th>
               <th className="text-left p-3 border-b border-border">シロアリ110番</th>
-              <th className="text-left p-3 border-b border-border">一般的な相場</th>
+              <th className="text-left p-3 border-b border-border">他の業者</th>
             </tr>
           </thead>
           <tbody>
             <tr className="border-b border-border">
               <td className="p-3">単価の目安</td>
               <td className="p-3 font-bold text-primary-dark">1㎡ 1,320円（税込）</td>
-              <td className="p-3">1平方メートル 2,000〜3,000円程度</td>
+              <td className="p-3">業者により異なる（各社の公式サイト・見積もりで確認）</td>
             </tr>
             <tr className="border-b border-border">
               <td className="p-3">追加費用</td>
@@ -490,7 +490,7 @@ export default function Page() {
       </div>
 
       <h2 id="merit">口コミからわかったメリット</h2>
-      <h3>1. 料金が明朗で相場より安い傾向</h3>
+      <h3>1. 料金が公式に明示されていて明朗</h3>
       <p>1㎡1,320円（66㎡以下は一律88,000円）の明朗価格で、「ホームページ通りの金額だった」「追加費用がなかった」という声が多く、料金面で高く評価されています。</p>
       <h3>2. 全国対応で、地方でも依頼しやすい</h3>
       <p>全国47都道府県の加盟店ネットワークがあり、地元に選択肢が少ない地域でも電話で手配できる点が評価されています。</p>
