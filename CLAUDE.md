@@ -268,3 +268,7 @@
 - 内部リンク：fukyu→雨漏り・kominka→雨漏り。sitemap 1行追加（lastmod 12-12）・TOP lastmod 12-12
 - trust-audit は check_page 直呼び（out/ 上書きなし）：新規1URL・リンク追加2URL 指摘0。precheck 全項目OK（99p）・heading-lint 0件
 - src 52080e1 ／ deploy 15bcd167。queue 空欄0
+
+### 2026-12-17 ②okina yukashita-tenken FAQ 出典なし2か所（7日ルール明け 12/10→12/17）
+- FAQ「無料点検と有料点検の違い」：「施工受注を前提」「中立的な診断書・施工受注と独立」「有料点検が適しています」→ アサンテ公式「床下診断・お見積りは無料です。施工は有料」・JSHI FAQ「第三者的な立場から…」・国交省手引き（既存住宅状況調査技術者・6万円程度～）。FAQ「点検前の準備」：「床のきしみ」「点検の精度が高まります」「点検口周辺を片付け」削除→協会Q&A 2699（保証書の記載に決まりなし）・2654（薬剤有効期限5年）。いずれも 12/17 確認。updatedAt・sitemap lastmod 12-17
+- 補助金「多くない」型（articles.ts description・TOP FAQ）は 7日ルール中で見送り（hojo-kin ページ 12/13・TOP は articles.ts 12/12 の表示→12/19〜/12/20〜）。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-17/
