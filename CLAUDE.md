@@ -276,3 +276,7 @@
 ### 2026-12-19 ②okina higai-shoujou「場所別の被害症状」出典なし4節
 - 依頼の4か所（蟻道「最も確実」・蟻道破壊・中空音・築10年以上で無料調査）は 12/6 e63d138 で対応済み（本番も旧文言0）→同ページの出典なし4節（床下・柱/壁・畳/和室・天井裏）を協会Q&A 2277/1826/2252・川崎市PDF・東京都保健医療局（12/19確認）どおりに。「カビ臭」「壁紙の浮き・コンセント裏」「敷居ガタつく・押し入れ床板湾曲」「隅々は専門業者でなければ困難」は削除。updatedAt・sitemap lastmod 12-19
 - src fb1dfdd ／ deploy 665a45c5。precheck 全項目OK（99p）・可視差分1/103・felmat 3→3。残り出典なし（件数のみ）：h3「床のきしみ・沈み」・FAQ1 きしみ・h3「畳の沈み・床鳴り」・対応フロー「無料調査」「再発リスクを最小化」・まとめ「最大のポイント」→次回 12/26〜。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-19/
+
+### 2026-12-20 ②okina 補助金「多くない/少なく」（TOP FAQ・hojo-kin-zenkoku description）を出典つきに
+- TOP FAQ「シロアリ駆除のみを対象とした補助金は多くありません」・articles.ts description「補助金は少なく」→ hojo-kin-zenkoku（12/13）と同じ確認範囲：4自治体の2026年度制度（彦根市・瀬戸内町・熊谷市＝改修/リフォーム工事を伴えば対象、常陸大宮市＝対象外）はいずれも住宅リフォーム補助の中の扱い・全国網羅ではない。公式4自治体の資料を 12/20 再取得（すべて 200・記載変わらず）。新しい数字なし。hojo updatedAt・sitemap lastmod（TOP・hojo）12-20
+- src e780130 ／ deploy 727b7d86。precheck 全項目OK（99p）・可視差分 2/103（TOP・hojo）・felmat 3→3。本番 09:27 反映・deploy とバイト一致。articles.ts・TOP は今日変更→次は 12/27〜。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-20/
