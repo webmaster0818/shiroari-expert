@@ -132,7 +132,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-12-13">
+    <ArticleLayout meta={meta} updatedAt="2026-12-20">
       <FaqJsonLd items={faqs} />
 
       <div className="notice-box">
