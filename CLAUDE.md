@@ -280,3 +280,7 @@
 ### 2026-12-20 ②okina 補助金「多くない/少なく」（TOP FAQ・hojo-kin-zenkoku description）を出典つきに
 - TOP FAQ「シロアリ駆除のみを対象とした補助金は多くありません」・articles.ts description「補助金は少なく」→ hojo-kin-zenkoku（12/13）と同じ確認範囲：4自治体の2026年度制度（彦根市・瀬戸内町・熊谷市＝改修/リフォーム工事を伴えば対象、常陸大宮市＝対象外）はいずれも住宅リフォーム補助の中の扱い・全国網羅ではない。公式4自治体の資料を 12/20 再取得（すべて 200・記載変わらず）。新しい数字なし。hojo updatedAt・sitemap lastmod（TOP・hojo）12-20
 - src e780130 ／ deploy 727b7d86。precheck 全項目OK（99p）・可視差分 2/103（TOP・hojo）・felmat 3→3。本番 09:27 反映・deploy とバイト一致。articles.ts・TOP は今日変更→次は 12/27〜。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-20/
+
+### 2026-12-21 ②okina tenken-jiki の出典なし記述を公式どおりに
+- 「群飛は巣が成熟・新たな巣を作る段階」（冒頭・FAQ2）→東京都保健医療局（飛翔の近くでは被害の可能性）・協会Q&A 2278・川崎市。「5年ごと」→協会Q&A 2679 原文＋出典行。「問い合わせが集中・1〜2か月前」「暑い/寒い時期の実務上の事情」「3月ごろ」「無料点検は一般的なサービス」「築5年から同様」削除→国民生活センター 2018/3/1 点検商法（その場で契約しない）。新しい数字なし。updatedAt・sitemap lastmod 12-21
+- src b2f372d ／ deploy 8b1b48d6。precheck 全項目OK（99p）・可視差分 1/103・felmat 3→3。本番 09:36 反映・deploy とバイト一致。残り：tenken-jiki FAQ4「被害の有無は季節で変わらない」1（12/28〜）・chuuko 出典なし約5。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-21/
