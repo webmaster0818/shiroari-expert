@@ -36,7 +36,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-10-16">
+    <ArticleLayout meta={meta} updatedAt="2026-12-24">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ駆除は、同じ住宅でも会社によって見積もりが異なります。
@@ -78,11 +78,17 @@ export default function Page() {
 
       <h2>価格だけで選ばない理由</h2>
       <p>
-        極端に安い見積もりは、薬剤の希釈率を上げる、必要な工程を省く、保証を付けない、
-        といった方法で費用を下げている場合があります。施工の品質は、完了直後には判断できません。
-        <strong>差が明らかになるのは、数年後に再発した時点です</strong>。
-        そのため、保証の範囲と免責事項を見積もりの段階で確認しておくことをおすすめします。
+        国民生活センターは、害虫駆除の料金トラブル（相談事例はゴキブリ駆除）について「極端に安い価格を表示するウェブサイトや広告には気を付けましょう」と呼びかけています。
+        作業終了後に、広告等で提示された料金と異なる高額な請求を受けた事例が多くみられるとし、複数社から見積もりを取って比較・検討することが大切だと説明しています（<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="noopener noreferrer">国民生活センター 2025年3月4日公表</a>、2026年12月24日確認）。
       </p>
+      <p>
+        金額とあわせて、次の3点を見積もりの段階で確認してください（いずれも2026年12月24日確認）。
+      </p>
+      <ul>
+        <li><strong>薬剤</strong>：名称・濃度・使用量を確認します。協会の仕様書が、施工者に記録と5年間の保存を求めている項目です（<a href="https://www.hakutaikyo.or.jp/boujo/files/shiyousho.pdf" target="_blank" rel="noopener noreferrer">日本しろあり対策協会「防除施工標準仕様書」</a>）。会社によって薬剤の種類が違っても、協会認定の薬剤であれば防蟻効力の基準を満たしています（<a href="https://www.hakutaikyo.or.jp/faq/2643.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「2社の見積もりで薬剤の種類が違う」</a>）。</li>
+        <li><strong>施工方法</strong>：協会は、施工方法を事前に説明するよう業者を指導しており、納得できなければ他の業者を呼んで比べたほうがよいと案内しています（<a href="https://www.hakutaikyo.or.jp/faq/2706.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「施工方法の説明」</a>）。</li>
+        <li><strong>保証の範囲と免責事項</strong>：協会は保証内容を定めていないため、施工する業者に確認が必要です（<a href="https://www.hakutaikyo.or.jp/faq/2639.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「保証の対象」</a>）。</li>
+      </ul>
       <p>
         業者の見極め方は<Link href="/articles/shiroari-gyousha-erabikata/">業者の選び方</Link>、
         お住まいの地域で対応している会社は<Link href="/area/">エリア別ページ</Link>からご確認いただけます。

@@ -66,7 +66,7 @@ export default function Page() {
     return p;
   });
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-12-01">
+    <ArticleLayout meta={meta} updatedAt="2026-12-24">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ駆除業者を選ぶうえで最も重要なのは、<strong>公益社団法人日本しろあり対策協会の加盟有無</strong>と、<strong>施工方式・保証・対応エリア</strong>の3点が明確に開示されているかです。本記事では、公式サイトで運営会社と施工内容を確認できる主要6社を、編集部が独自基準で比較しました。
@@ -151,7 +151,7 @@ export default function Page() {
         <li><strong>電話のみで料金を確定し、現地調査を省く業者</strong>。被害状況を確認せずに見積もりを出す業者は、追加請求の原因となるおそれがあります。</li>
         <li><strong>運営会社情報が公式サイトに掲載されていない業者</strong>。法人格・所在地・代表者が明記されていない場合は契約を避けるべきです。</li>
         <li><strong>「即日決定で半額」など過剰な値引きで即決を求める業者</strong>。冷静な判断を妨げる営業手法は、契約後のトラブルにつながります。</li>
-        <li><strong>使用薬剤の名称・希釈率を開示しない業者</strong>。シロアリ用薬剤は防除施工士が登録薬剤を使用する必要があり、開示できない業者は品質に問題がある可能性があります。</li>
+        <li><strong>使用する薬剤や施工方法を説明しない業者</strong>。日本しろあり対策協会の仕様書は、居住者に施工内容・使用薬剤などを十分に説明してから施工すること、薬剤の名称・濃度・使用量などを記録して5年間保存することを定めています（<a href="https://www.hakutaikyo.or.jp/boujo/files/shiyousho.pdf" target="_blank" rel="noopener noreferrer">日本しろあり対策協会「防除施工標準仕様書」</a>）。協会は、施工方法の説明に納得できなければ他の業者を呼んで比べたほうがよいと案内しています（<a href="https://www.hakutaikyo.or.jp/faq/2706.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「施工方法の説明」</a>）。なお、仕様書は協会の基準で、シロアリ駆除に法律で義務付けられた資格はありません（<a href="https://www.hakutaikyo.or.jp/faq/2708.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「駆除の資格」</a>）。いずれも2026年12月24日確認。</li>
         <li><strong>飛び込み訪問で床下点検を強要する業者</strong>。点検商法の典型的な手口で、契約を急がせる例が多いためご注意ください。</li>
       </ul>
       <p>
