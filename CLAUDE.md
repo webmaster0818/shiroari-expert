@@ -316,3 +316,7 @@
 ### 2026-12-28 ②okina yukashita-tenken・tenken-jiki 全文照合・出典なし記述を公式どおりに
 - 「羽アリの季節から逆算」「被害の有無は季節によって変わらない」は公式の裏付けなし→削除し協会Q&A 2274（定期的な調査）等に。「点検サイクルは5年」は施工の間隔（Q&A 2679）との取り違え→点検は住宅金融支援機構「土台・床組 4〜5年ごと」。林産試験場の出典URLの誤り（1308-4.pdf は別資料）→ upload/10413/10304010104.pdf に訂正（数値は一致）。点検項目→協会 蟻害・腐朽検査制度、点検商法・クーリングオフ→国民生活センター・消費者庁。title・description 不変。updatedAt・sitemap lastmod 12-28
 - src 5b59a6f ／ deploy 2244e16c。precheck 全項目OK（99p）・可視差分 2/103・ASPリンク一致・本番 09:25 確認・全99ページ deploy とバイト一致。次は 2027-01-04〜。シロアリ110番の公式は robots.txt が 403 のため今回は未再確認（11/20 確認のまま）。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-28/
+
+### 2026-12-29 ②okina chuuko-juutaku-inspection 全文照合・出典なし記述を公式どおりに
+- 「防除施工士などの専門資格保持者が床下に進入」は裏付けなし→削除。防除施工士は施工の資格、検査は協会の「蟻害・腐朽検査士」と検査制度、法律で義務付けられた資格はない（Q&A 2708）。内見の確認点→東京都・川崎市、契約後の調査・業者選定→JSHI・国交省手引き、保証・部材交換→Q&A 2639/2692。title・description 不変。updatedAt・sitemap lastmod 12-29
+- src 156d6a4 ／ deploy 80d94c2b。precheck 全項目OK（99p）・可視差分 1/103・ASPリンク一致。次は 2027-01-05〜。次回候補（hosho-naiyou の出典なし一覧）と記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-29/
