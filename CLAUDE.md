@@ -320,3 +320,8 @@
 ### 2026-12-29 ②okina chuuko-juutaku-inspection 全文照合・出典なし記述を公式どおりに
 - 「防除施工士などの専門資格保持者が床下に進入」は裏付けなし→削除。防除施工士は施工の資格、検査は協会の「蟻害・腐朽検査士」と検査制度、法律で義務付けられた資格はない（Q&A 2708）。内見の確認点→東京都・川崎市、契約後の調査・業者選定→JSHI・国交省手引き、保証・部材交換→Q&A 2639/2692。title・description 不変。updatedAt・sitemap lastmod 12-29
 - src 156d6a4 ／ deploy 80d94c2b。precheck 全項目OK（99p）・可視差分 1/103・ASPリンク一致。次は 2027-01-05〜。次回候補（hosho-naiyou の出典なし一覧）と記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-29/
+
+### 2026-12-30 ②okina shiroari-hosho-naiyou 出典なし記述を公式どおりに
+- 「点検を受けず失効していた事例」「見落とされやすいのが義務」「進入できない区画は珍しくない」等は裏付けなし→削除。協会Q&A 2650〜2659・2679・2692・2699・2700（年1回点検は業者の保険会社が義務付けている場合が一般的）どおりに。title・description 不変。updatedAt・sitemap lastmod 12-30
+- 各社の表はこの記事だけ `WARRANTY_CHECKED` で差し替え（アサンテ・ハウスプロテクト 12/30確認）。providers.ts は不変。シロアリ110番・害獣駆除110番・ミツモアは robots.txt 403 で未確認・据え置き
+- src db604ca ／ deploy 9ebc7f18。precheck 全項目OK（99p）・可視差分 1/103・ASPリンク一致。次は 2027-01-06〜。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-30/
