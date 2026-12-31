@@ -325,3 +325,8 @@
 - 「点検を受けず失効していた事例」「見落とされやすいのが義務」「進入できない区画は珍しくない」等は裏付けなし→削除。協会Q&A 2650〜2659・2679・2692・2699・2700（年1回点検は業者の保険会社が義務付けている場合が一般的）どおりに。title・description 不変。updatedAt・sitemap lastmod 12-30
 - 各社の表はこの記事だけ `WARRANTY_CHECKED` で差し替え（アサンテ・ハウスプロテクト 12/30確認）。providers.ts は不変。シロアリ110番・害獣駆除110番・ミツモアは robots.txt 403 で未確認・据え置き
 - src db604ca ／ deploy 9ebc7f18。precheck 全項目OK（99p）・可視差分 1/103・ASPリンク一致。次は 2027-01-06〜。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-30/
+
+### 2026-12-31 ②okina gyousha-erabikata・aimitsumori 出典なし記述を公式どおりに
+- gyousha-erabikata 全文：「正規業者なら原則無料」「有資格者かが品質の指標」「施工品質は業者ごとに差」「即日決定で半額」等は裏付けなし→協会Q&A 2650/2651/2653/2682/2685/2706/2707/2708・施工士規程・国民生活センター 2018/2025・消費者庁に。「しろあり防除士」は別資格ではなく規程での防除施工士の略称→見出しを1つに。くらしのマーケットは「全国47都道府県」ではなくシロアリ駆除のエリア一覧は45都府県（北海道・秋田県なし）・共通作業内容に「作業日から5年保証」。aimitsumori は FAQ 3問。title・description・h1 不変。updatedAt・sitemap lastmod 12-31
+- 各社の表はこの記事だけ差し替え（アサンテ・ハウスプロテクト・くらしのマーケット 12/31確認）。providers.ts は不変。シロアリ110番・害獣駆除110番・ミツモアは robots.txt 403 で未確認・据え置き
+- src 9a93bd8 ／ deploy 354ce8f2。precheck 全項目OK（99p）・可視差分 2/103・ASPリンク一致。次は 2027-01-07〜。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2026-12-31/
