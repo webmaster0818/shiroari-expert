@@ -15,144 +15,141 @@ const faqs: FaqItem[] = [
   {
     question: "シロアリの羽アリは白くないのですか？",
     answer:
-      "白くありません。川崎市・秋田市の解説では、ヤマトシロアリの羽アリ（有翅虫）は体の大部分が黒褐色で、翅は暗褐色とされています。白っぽく見えるのは巣の中で暮らす働きアリ・兵アリで、体色は乳白色です。窓際などで見かける黒っぽい羽アリもシロアリの可能性があるため、触角・くびれ・翅の形で見分けてください。",
+      "ヤマトシロアリの羽アリは白くありません。川崎市・秋田市の解説では、体は黒褐色（川崎市は「大部分が黒褐色」）で、翅は暗褐色とされています。乳白色なのは働きアリ・兵アリです。名古屋市は、イエシロアリの羽アリは翅が淡黄色で、体色もヤマトシロアリのように黒くないと説明しています。窓際などで見かける黒っぽい羽アリもシロアリの可能性があるため、触角・くびれ・翅の形で見分けてください。",
   },
   {
     question: "シロアリの羽アリとクロアリの羽アリはどう違いますか？",
     answer:
-      "触角・くびれ・羽の3点で判別できます。シロアリは触角がまっすぐな数珠状、腹部にくびれがなく、4枚の羽が同じ大きさです。クロアリは触角がL字に曲がり、腹部に明確なくびれがあり、前後で羽の大きさが異なります。",
+      "触角・胴・翅の3点が違います。シロアリは触角が数珠状でまっすぐ、胴がずん胴で、前後の翅がほぼ同じ大きさです。アリは触角が「く」の字形、胴がくびれ、前翅が後翅より大きくなります（中野区・川崎市・大阪市港区の資料、2027年1月1日確認）。",
   },
   {
     question: "ヤマトシロアリとイエシロアリの違いは？",
     answer:
-      "ヤマトシロアリは全国に分布し、4〜5月の昼間に黒っぽい羽アリで群飛します。イエシロアリは関東以西の温暖地に分布し、6〜7月の夜間に黄褐色の羽アリで群飛します。イエシロアリのほうが加害力が強く、被害規模が大きくなる傾向があります。",
+      "分布と羽アリが飛ぶ時期が異なります。日本しろあり対策協会は、ヤマトシロアリは北海道北部を除く日本全土に分布して4〜5月の昼間（沖縄は2月、東北・北海道は6月頃）に、イエシロアリは神奈川県以西の海岸線に沿った温暖な地域と千葉県の一部、南西諸島、小笠原諸島に分布して6〜7月の夜に群飛すると説明しています。中野区は、イエシロアリは加害速度が速く、被害は建物全体に及ぶとしています（2027年1月1日確認）。",
   },
   {
     question: "アメリカカンザイシロアリは在来種と何が違いますか？",
     answer:
-      "アメリカカンザイシロアリは乾燥材を加害する外来種で、土壌からの侵入経路を持たないため、床下点検では発見しにくい特徴があります。屋根裏や家具からも侵入し、駆除には別途専門技術が必要です。輸入家具や輸入木材からの侵入例が報告されています。",
+      "東京都保健医療局は、ほかのシロアリのように地面から侵入するのではなく、羽アリが住宅などへ直接入り込み、屋根裏や壁の中、家具などで繁殖することを大きな特徴に挙げています。木材の内部に巣を作るため被害箇所の特定が難しく、中古家具や輸入木材製品を搬入する際は注意するよう案内しています。中野区は、対応していない業者もあるとしています（2027年1月1日確認）。",
   },
   {
     question: "羽アリを発見したら写真を撮るべきですか？",
     answer:
-      "はい。羽アリの種類判別は専門業者でも実物・写真で行うため、群飛時に複数枚の写真を撮影してください。触角・腹部・羽の形がわかる接写があると判別精度が高まります。日時と場所もメモすると、業者の調査に役立ちます。",
+      "写真に加えて、虫そのものと出てきた場所の記録を残すことをおすすめします。日本しろあり対策協会は、業者が来るまで出来ればそのままにしておいたほうがよいとし、殺虫剤を使う場合は、出てきた箇所をメモし、出てきた虫は袋などに入れて保管して、業者が来た際に見せるよう回答しています（2027年1月1日確認）。",
   },
   {
     question: "羽アリの群飛は何回起こりますか？",
     answer:
-      "群飛は通常1日〜数日続き、その後収まります。同じ住宅で複数年続けて群飛が確認される場合は、敷地内または建物内に巣が定着している可能性が高く、専門業者の床下点検を強く推奨します。",
+      "日本しろあり対策協会は、アメリカカンザイシロアリは6〜9月の昼間に数回ずつ何度も群飛すると説明しています。ヤマトシロアリとイエシロアリの群飛の回数は、確認した自治体と協会の資料には記載がありませんでした。毎年5月ごろに羽アリが出るという相談に対し、日本しろあり対策協会は「シロアリの羽アリにほぼ間違いないので専門業者に見てもらって下さい」と回答しています（2027年1月1日確認）。",
   },
 ];
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta}>
+    <ArticleLayout meta={meta} updatedAt="2027-01-01">
       <FaqJsonLd items={faqs} />
       <p>
-        春から夏にかけて、窓際に黒っぽい羽のある虫が集まることがあります。これがシロアリの羽アリかクロアリの羽アリかによって、対応は大きく異なります。本記事では、<strong>触角・くびれ・羽の3点</strong>で判別する方法と、ヤマトシロアリ・イエシロアリ・アメリカカンザイシロアリの違いを整理します。
+        春から夏にかけて、窓際に羽のある虫が集まることがあります。シロアリの羽アリであれば、近くに被害がある可能性があります。本記事では、<strong>触角・くびれ・翅の3点</strong>でアリと見分ける方法と、ヤマトシロアリ・イエシロアリ・アメリカカンザイシロアリの違いを、自治体と日本しろあり対策協会の資料にもとづいて整理します。
       </p>
 
       <div className="notice-box">
-        <p className="font-bold text-primary-dark mb-1">結論：シロアリの羽アリは白くなく、黒褐色です</p>
+        <p className="font-bold text-primary-dark mb-1">結論：ヤマトシロアリの羽アリは白くなく、黒褐色です</p>
         <ul className="text-sm leading-relaxed mb-0">
-          <li><strong>羽アリの色</strong>：ヤマトシロアリの羽アリは体の大部分が黒褐色で、翅は暗褐色です（<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>・<a href="https://www.city.akita.lg.jp/kurashi/kenko/1005367/1013033/1009997/1005527.html" target="_blank" rel="noopener noreferrer">秋田市「衛生害虫（シロアリ）」</a>）。</li>
-          <li><strong>白いのは巣の中の個体</strong>：働きアリ・兵アリは体色が乳白色で、通常は木材や土の中で生活しているため目に触れにくい個体です（<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>）。</li>
+          <li><strong>羽アリの色</strong>：ヤマトシロアリの羽アリは体の大部分が黒褐色で、翅は暗褐色です（<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>・<a href="https://www.city.akita.lg.jp/kurashi/kenko/1005367/1013033/1009997/1005527.html" target="_blank" rel="noopener noreferrer">秋田市「衛生害虫（シロアリ）」</a>）。イエシロアリの羽アリは翅が淡黄色で、体色もヤマトシロアリのように黒くありません（<a href="https://www.city.nagoya.jp/kenkofukushi/eisei/1015269/1034848/1015298/1034489/1015332.html" target="_blank" rel="noopener noreferrer">名古屋市衛生研究所「シロアリ類」</a>）。</li>
+          <li><strong>白いのは巣の中の個体</strong>：働きアリ・兵アリは体色が乳白色です（<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>）。</li>
           <li><strong>見分け方</strong>：シロアリは触角がじゅず状、胴がずん胴、前後の翅がほぼ同じ大きさです。アリは触角が「く」の字形、胴がくびれ、前翅が後翅より大きくなります（<a href="https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/pet-doubutsu/shiroari.html" target="_blank" rel="noopener noreferrer">中野区「シロアリについて」</a>・<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>）。</li>
         </ul>
       </div>
 
       <h2>シロアリとクロアリの基本判別</h2>
       <p>
-        シロアリは名前に「アリ」と付きますが、分類上はゴキブリに近い仲間で、クロアリ（ハチの仲間）とは生物分類が大きく異なります。羽アリの段階では見た目が似ていますが、以下の3点で確実に判別できます。
+        シロアリは名前に「アリ」と付きますが、アリの仲間ではありません。川崎市は、シロアリの祖先はゴキブリの祖先と一緒だと言われていると説明しています。羽アリは見た目が似ていますが、次の3点が異なります。
       </p>
       <table>
         <thead>
-          <tr><th>判別点</th><th>シロアリの羽アリ</th><th>クロアリの羽アリ</th></tr>
+          <tr><th>判別点</th><th>シロアリの羽アリ</th><th>アリの羽アリ</th></tr>
         </thead>
         <tbody>
-          <tr><td>触角の形</td><td>まっすぐな数珠状</td><td>L字に曲がる</td></tr>
-          <tr><td>腹部のくびれ</td><td>くびれなし（寸胴）</td><td>明確なくびれあり</td></tr>
-          <tr><td>羽の大きさ</td><td>前後4枚すべて同じ大きさ</td><td>前羽が大きく後羽が小さい</td></tr>
-          <tr><td>体長</td><td>4〜7mm（種により異なる）</td><td>4〜13mm</td></tr>
+          <tr><td>触角の形</td><td>数珠状でまっすぐ</td><td>「く」の字形（まっすぐ伸ばすこともある）</td></tr>
+          <tr><td>胴</td><td>ずん胴</td><td>くびれている</td></tr>
+          <tr><td>翅の大きさ</td><td>前後の翅がほぼ同じ大きさ</td><td>前翅が大きく、後翅が小さい</td></tr>
         </tbody>
       </table>
+      <p className="text-sm">
+        出典：<a href="https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/pet-doubutsu/shiroari.html" target="_blank" rel="noopener noreferrer">中野区「シロアリについて」</a>・<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>・<a href="https://www.city.osaka.lg.jp/minato/cmsfiles/contents/0000623/623811/003.pdf" target="_blank" rel="noopener noreferrer">大阪市港区「シロアリ」（PDF）</a>（2027年1月1日確認）
+      </p>
 
       <h2>日本で被害をもたらす主要3種</h2>
-      <h3>1. ヤマトシロアリ</h3>
       <p>
-        日本全国に分布する最も一般的な在来種です。北海道の一部を除き全国で被害が確認されています。
+        日本しろあり対策協会は、建築物を加害するシロアリは主にヤマトシロアリとイエシロアリで、最近は「乾材シロアリ」の仲間であるアメリカカンザイシロアリとダイコクシロアリの被害が増えてきていると説明しています（<a href="https://www.hakutaikyo.or.jp/faq/1813.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「わが国で建築物を加害するシロアリの種類と分布」</a>・2027年1月1日確認）。ここでは、このうち3種を取り上げます。
       </p>
+      <h3>1. ヤマトシロアリ</h3>
       <ul>
-        <li><strong>体色</strong>：黒褐色〜暗褐色</li>
-        <li><strong>体長</strong>：4〜7mm</li>
-        <li><strong>群飛時期</strong>：4〜5月の昼間（雨上がりの暖かい日）</li>
-        <li><strong>加害力</strong>：中程度。土壌からの侵入が主</li>
-        <li><strong>巣の特徴</strong>：明確な巣を作らず、加害箇所＝巣となる「分散巣」型</li>
+        <li><strong>分布</strong>：北海道北部を除く日本全土（協会）</li>
+        <li><strong>羽アリの色</strong>：体は黒褐色、翅は暗褐色（秋田市）</li>
+        <li><strong>羽アリの体長</strong>：4.5〜7.5mm（秋田市）</li>
+        <li><strong>巣</strong>：特別な巣は作らず、加害した場所が巣を兼ねる（中野区）</li>
+        <li><strong>被害</strong>：湿った木材や土の中で生活し、主に建物の下部を加害する（中野区）</li>
       </ul>
 
       <h3>2. イエシロアリ</h3>
-      <p>
-        関東以西の温暖地に分布し、ヤマトシロアリより加害力が強い種です。千葉県・神奈川県以西、四国・九州・沖縄で多く確認されます。
-      </p>
       <ul>
-        <li><strong>体色</strong>：黄褐色〜橙色</li>
-        <li><strong>体長</strong>：7〜9mm（ヤマトシロアリより大型）</li>
-        <li><strong>群飛時期</strong>：6〜7月の夜間（蒸し暑い夜）</li>
-        <li><strong>加害力</strong>：強い。1コロニーで100万頭規模の大きな巣を作る</li>
-        <li><strong>巣の特徴</strong>：地中や床下・壁内に明確な巣を作る</li>
+        <li><strong>分布</strong>：神奈川県以西の海岸線に沿った温暖な地域と千葉県の一部、南西諸島、小笠原諸島（協会）</li>
+        <li><strong>羽アリの色</strong>：翅は淡黄色で、体色もヤマトシロアリのように黒くない（名古屋市）</li>
+        <li><strong>羽アリの体長</strong>：7〜8mm（名古屋市・板橋区）、7.4〜9.4mm（大阪市港区の資料）</li>
+        <li><strong>巣</strong>：建物や地中に塊状の大きな巣を作り、大きいものでは100万頭に達する（中野区）</li>
+        <li><strong>被害</strong>：水を運んで木材を湿らせながら加害し、被害は建物全体に及ぶ（中野区）</li>
       </ul>
 
       <h3>3. アメリカカンザイシロアリ</h3>
-      <p>
-        北米原産の外来種で、乾燥材を加害する特殊な生態を持ちます。1970年代に日本に侵入したとされ、関東を中心に被害が拡大しています。
-      </p>
       <ul>
-        <li><strong>体色</strong>：黄褐色〜赤褐色</li>
-        <li><strong>体長</strong>：5〜8mm</li>
-        <li><strong>群飛時期</strong>：6〜9月の昼間（高温期）</li>
-        <li><strong>加害力</strong>：強い。床下を経由せず家具・建材から直接侵入</li>
-        <li><strong>巣の特徴</strong>：構造材内部に小規模な巣を多数作る</li>
-        <li><strong>特異性</strong>：粒状のフン（砂粒状）を排出する</li>
+        <li><strong>分布</strong>：日本の半数以上の都道府県で見つかっている（中野区）。宮城県から沖縄県まで24都府県で点在（大阪市港区の資料）</li>
+        <li><strong>体長</strong>：6〜8mm（大阪市港区の資料）</li>
+        <li><strong>巣</strong>：特別に加工した巣や蟻道は作らず、乾燥した木材の中に小集団で生活する（中野区）</li>
+        <li><strong>被害</strong>：建物の乾いた木材や、ピアノ・たんす・机などの家具類を食害する（中野区）</li>
+        <li><strong>特徴</strong>：被害材の孔から、乾いた砂粒状の糞を排出する（中野区）</li>
       </ul>
+      <p className="text-sm">
+        出典：<a href="https://www.hakutaikyo.or.jp/faq/1813.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「わが国で建築物を加害するシロアリの種類と分布」</a>・<a href="https://www.city.akita.lg.jp/kurashi/kenko/1005367/1013033/1009997/1005527.html" target="_blank" rel="noopener noreferrer">秋田市「衛生害虫（シロアリ）」</a>・<a href="https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/pet-doubutsu/shiroari.html" target="_blank" rel="noopener noreferrer">中野区「シロアリについて」</a>・<a href="https://www.city.nagoya.jp/kenkofukushi/eisei/1015269/1034848/1015298/1034489/1015332.html" target="_blank" rel="noopener noreferrer">名古屋市衛生研究所「シロアリ類」</a>・<a href="https://www.city.itabashi.tokyo.jp/kenko/eisei/doubutsu/sumai/1004038.html" target="_blank" rel="noopener noreferrer">板橋区「すまいの虫図鑑 シロアリ」</a>・<a href="https://www.city.osaka.lg.jp/minato/cmsfiles/contents/0000623/623811/003.pdf" target="_blank" rel="noopener noreferrer">大阪市港区「シロアリ」（PDF）</a>（2027年1月1日確認）
+      </p>
 
       <h2>群飛（ぐんぴ）を見つけたら確認すべきこと</h2>
       <h3>群飛とは何か</h3>
       <p>
-        群飛は、シロアリの巣から羽アリが一斉に飛び立ち、新しい巣を作るためにペアリングする現象です。群飛が確認された場所は、近隣にシロアリの巣が存在することを示す<strong>最も確実なサイン</strong>です。
+        群飛は、巣から多数の羽アリが飛び出すことです。飛び立った羽アリは翅を落として交尾し、新しい巣を作ります（<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/siroari.pdf" target="_blank" rel="noopener noreferrer">川崎市「シロアリ」（PDF）</a>）。東京都保健医療局は、羽アリの飛翔が見られた近くでは<strong>シロアリによる被害がある可能性がある</strong>としています（<a href="https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/eisei/yomimono/nezukon/shiroari" target="_blank" rel="noopener noreferrer">東京都保健医療局「シロアリ」</a>）。いずれも2027年1月1日確認。
       </p>
       <h3>群飛発見時の3ステップ</h3>
       <ol>
-        <li><strong>個体を採取し写真撮影</strong>：触角・腹部・羽の形がわかる接写を3枚以上撮影。死骸は密閉できる袋などに保管。</li>
-        <li><strong>群飛場所と日時を記録</strong>：建物のどこから出てきたか（窓・床下点検口・換気口など）を特定。</li>
-        <li><strong>専門業者に連絡</strong>：群飛は活動中の巣の証拠のため、できるだけ早く現地調査を依頼。</li>
+        <li><strong>出てきた場所を記録する</strong>：秋田市は、羽アリの這い出すところから被害箇所がわかることがあるとしています（<a href="https://www.city.akita.lg.jp/kurashi/kenko/1005367/1013033/1009997/1005527.html" target="_blank" rel="noopener noreferrer">秋田市「衛生害虫（シロアリ）」</a>）。</li>
+        <li><strong>虫を保管する</strong>：殺虫剤を使う場合、協会は、出てきた箇所をメモし、出てきた虫を袋などに入れて保管し、業者に見せるよう回答しています（<a href="https://www.hakutaikyo.or.jp/faq/2669.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「殺虫剤をスプレーしてもよいでしょうか」</a>）。</li>
+        <li><strong>専門業者に建物を見てもらう</strong>：玄関前に羽アリの死骸が数匹落ちていたという相談にも、協会は念のため点検してもらうよう回答しています（<a href="https://www.hakutaikyo.or.jp/faq/2673.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「羽アリの死骸が数匹落ちていました」</a>）。</li>
       </ol>
-
-      <h2>羽アリと間違えやすい虫</h2>
-      <ul>
-        <li><strong>ユスリカ</strong>：体が細長く、口の周りに毛束がある。シロアリより明らかに細い。</li>
-        <li><strong>ハネカクシ</strong>：羽が小さく短い。腹部の節が明確。</li>
-        <li><strong>シバンムシ</strong>：丸みのある体形で羽は背中に隠れる。シロアリとは形状が大きく異なる。</li>
-      </ul>
+      <p>
+        秋田市は、這い出てきた羽アリは市販の殺虫剤で駆除できるものの、木材の内部にはまだ職アリがいるため、引き続き加害されると説明しています（<a href="https://www.city.akita.lg.jp/kurashi/kenko/1005367/1013033/1009997/1005527.html" target="_blank" rel="noopener noreferrer">秋田市「衛生害虫（シロアリ）」</a>・2027年1月1日確認）。
+      </p>
 
       <h2>群飛時期カレンダー</h2>
       <table>
         <thead>
-          <tr><th>時期</th><th>種類</th><th>地域</th><th>時間帯</th></tr>
+          <tr><th>種類</th><th>日本しろあり対策協会</th><th>東京都保健医療局</th><th>大阪市港区の資料</th></tr>
         </thead>
         <tbody>
-          <tr><td>4〜5月</td><td>ヤマトシロアリ</td><td>全国</td><td>昼間（雨上がり）</td></tr>
-          <tr><td>6〜7月</td><td>イエシロアリ</td><td>関東以西</td><td>夜間（蒸し暑い夜）</td></tr>
-          <tr><td>6〜9月</td><td>アメリカカンザイシロアリ</td><td>関東中心に拡大中</td><td>昼間（高温期）</td></tr>
+          <tr><td>ヤマトシロアリ</td><td>4〜5月の昼間（沖縄2月、東北・北海道6月頃）</td><td>主に4〜5月、雨上がりで晴れた風のある日の昼間</td><td>4〜6月の昼間</td></tr>
+          <tr><td>イエシロアリ</td><td>6〜7月の夜。電灯に飛来</td><td>主に6〜7月頃の夕方。夜間にも飛翔することがある</td><td>6〜7月の夕方〜夜</td></tr>
+          <tr><td>アメリカカンザイシロアリ</td><td>6〜9月の昼間に数回ずつ何度も</td><td>主に5〜9月の日中</td><td>6〜9月の昼間</td></tr>
         </tbody>
       </table>
+      <p className="text-sm">
+        出典：<a href="https://www.hakutaikyo.or.jp/faq/2278.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A「羽アリが飛ぶ時期はいつごろですか？」</a>・<a href="https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/eisei/yomimono/nezukon/shiroari" target="_blank" rel="noopener noreferrer">東京都保健医療局「シロアリ」</a>・<a href="https://www.city.osaka.lg.jp/minato/cmsfiles/contents/0000623/623811/003.pdf" target="_blank" rel="noopener noreferrer">大阪市港区「シロアリ」（PDF）</a>（2027年1月1日確認）
+      </p>
 
-      <h2>まとめ：写真による記録と早期のご相談をおすすめします</h2>
+      <h2>まとめ：出てきた場所の記録と虫の保管をおすすめします</h2>
       <p>
-        羽アリを見つけた段階で正確な判別ができれば、被害規模を最小限に抑える対応が可能です。<strong>触角・くびれ・羽の3点</strong>でシロアリかどうかを判別し、シロアリと判断された場合は群飛の写真と日時を記録のうえ、速やかに専門業者の床下点検を依頼してください。
+        羽アリを見つけたら、<strong>触角・くびれ・翅の3点</strong>でシロアリかどうかを見分けます。シロアリと思われる場合は、出てきた場所と日時を記録し、虫を袋などに保管したうえで、専門業者に建物の点検を依頼してください。
         室内のどこから羽アリが出やすいかは<a href="/articles/shiroari-haneari-dokokara/">羽アリはどこから出る？</a>でご説明しています。
       </p>
       <p>
-        在来の2種（ヤマトシロアリ・イエシロアリ）と外来種（アメリカカンザイシロアリ）では駆除手順が異なるため、種類の判別は対応方針の決定に直結する重要な情報です。
+        アメリカカンザイシロアリには対応していない業者もあると中野区は案内しています（<a href="https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/pet-doubutsu/shiroari.html" target="_blank" rel="noopener noreferrer">中野区「シロアリについて」</a>・2027年1月1日確認）。点検を依頼する際は、羽アリを見た時期と時間帯もあわせて伝えてください。
       </p>
 
       <FAQ items={faqs} />
