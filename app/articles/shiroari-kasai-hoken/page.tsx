@@ -45,7 +45,7 @@ const faqs: FaqItem[] = [
   {
     question: "シロアリの予防費用も雑損控除の対象になりますか？",
     answer:
-      "対象になりません。国税庁は、シロアリの被害を事前に防止するための費用と、駆除とともに行う予防のための費用は、応急的な措置の費用ではないため雑損控除の対象にならないとしています（令和7年8月1日現在の法令に基づく回答）。",
+      "対象になりません。国税庁は、シロアリの被害を事前に防止するための費用と、駆除とともに行う予防のための費用は、応急的な措置の費用ではないため雑損控除の対象にならないとしています（令和8年8月1日現在の法令に基づく回答、2027年1月1日確認）。",
   },
   {
     question: "保険の適用を相談する際に用意すべき書類は？",
@@ -56,7 +56,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-11-21">
+    <ArticleLayout meta={meta} updatedAt="2027-01-01">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ被害そのものは、<strong>火災保険では補償の対象外であることが多い</strong>と損害保険会社は説明しています（<a href="https://www.sompo-direct.co.jp/eraberu/kotsu/article/column038.html" target="_blank" rel="noopener noreferrer">SOMPOダイレクト</a>）。<strong>地震保険</strong>は地震・噴火・津波による損害を補償する保険のため（<a href="https://www.sonpo.or.jp/insurance/jishin/" target="_blank" rel="noopener noreferrer">日本損害保険協会</a>）、シロアリ被害は対象になりません。一方、シロアリ被害の修繕費用と駆除費用は、所得税の雑損控除の対象です（国税庁）。本記事では、約款で確認すべきポイントと、雑損控除の要件を整理します（2026年11月21日確認）。

@@ -333,4 +333,5 @@
 
 ### 2027-01-01 ②okina yobou・hane-ari-mikiwake 出典なし記述を公式どおりに
 - yobou 全文：「5年サイクルのメリット」「誘引リスクを大幅に下げられます」「植栽の根元に防蟻処理」「防湿シートは効果的」「防蟻塗料は長期間の予防効果」は裏付けなし→協会 仕様書・Q&A、国交省、住宅金融支援機構、川崎市・東京都・名古屋市に。仕様書の土壌処理は基礎の内側が対象で、外周辺は行わない。hane-ari-mikiwake：体長・分布・群飛を自治体と協会の資料どおりに、出典のない「間違えやすい虫」の節を削除。title・description・h1 不変。updatedAt・sitemap lastmod 2027-01-01
+- kasai-hoken：国税庁 質疑応答事例の基準日を「令和7年8月1日現在」→「令和8年8月1日現在」（1/1確認・内容は不変）
 - src 13b6692 ／ deploy 15a5dfaf。precheck 全項目OK（99p）・可視差分 2/103・ASPリンク一致。次は 2027-01-08〜。記録 ~/.openclaw/workspace/growth/okina/shiroari-fix-2027-01-01/
