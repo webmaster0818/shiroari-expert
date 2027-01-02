@@ -41,7 +41,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleLayout meta={meta} updatedAt="2026-12-23">
+    <ArticleLayout meta={meta} updatedAt="2027-01-02">
       <FaqJsonLd items={faqs} />
       <p>
         シロアリ駆除の費用は<strong>工法と床面積</strong>で大きく変わります。本記事では「バリア工法（液剤散布型）」と「ベイト工法（毒餌型）」の2つについて、費用構造と、見積もりで確認すべき項目を整理します。
@@ -99,7 +99,7 @@ export default function Page() {
       </p>
       <h3>4. 保証費・点検費</h3>
       <p>
-        保証期間や、保証期間中の<strong>再発時の無償対応範囲</strong>は業者ごとに異なります。「再発時に駆除のみ無料／木部交換は実費」のように条件が分かれるため、書面で確認してください。
+        保証期間や、保証期間中の<strong>再発時の無償対応範囲</strong>は業者に確認が必要です。日本しろあり対策協会は、協会では保証内容を定めていないため、施工した業者に確認するよう回答しています（<a href="https://www.hakutaikyo.or.jp/faq/2639.html" target="_blank" rel="noopener noreferrer">協会Q&amp;A</a>・2027年1月2日確認）。再発時の駆除と、食害を受けた木部の交換がそれぞれ保証の対象になるかを、書面で確認してください。
       </p>
 
       <h2>追加費用が発生するケースの例</h2>
